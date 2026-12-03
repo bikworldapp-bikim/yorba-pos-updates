@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.68",
-  "versionCode": 70,
-  "size": 150924100,
-  "sha256": "20fe2da65cc58e2c897001951ce276ce5810493fbd82bcc8f2095c107be28b92",
-  "notes": "모바일 POS 1.0.68+70\n\n- 주문 사진 목록에서 같은 매장의 다른 주문으로 전체 사진을 이동합니다.\n- 사진 변경은 Firebase와 Windows PC에 동기화되며 오프라인 기기는 다시 연결되면 반영됩니다.\n- 촬영 화면에서 최근 사진을 확인할 수 있습니다.\n",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.68%2B70/YorbaMobile-1.0.68-70.apk"
+  "versionName": "1.0.69",
+  "versionCode": 71,
+  "size": 150956868,
+  "sha256": "46d75692b84420045e2205da725a07e25a04882ce320c37e0e7e537e2a6e0961",
+  "notes": "모바일 POS 1.0.69+71\n\nCapture & Find에서 동기화할 때 Windows POS의 선택 사진 이동 기록을 반영합니다.",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.69%2B71/YorbaMobile-1.0.69-71.apk"
 }
