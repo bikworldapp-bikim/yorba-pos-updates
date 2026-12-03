@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.69",
-  "versionCode": 71,
+  "versionName": "1.0.70",
+  "versionCode": 72,
   "size": 150956868,
-  "sha256": "46d75692b84420045e2205da725a07e25a04882ce320c37e0e7e537e2a6e0961",
-  "notes": "모바일 POS 1.0.69+71\n\nCapture & Find에서 동기화할 때 Windows POS의 선택 사진 이동 기록을 반영합니다.",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.69%2B71/YorbaMobile-1.0.69-71.apk"
+  "sha256": "57178978c1565b2f1e5f8c66e86ad734dbe314779ffcd6bdf645b040923161d5",
+  "notes": "모바일 POS 1.0.70+72\n\nWindows에서 선택 이동한 사진의 원본과 백업이 같은 번호로 연결된 경우 모바일에서도 한 장으로 동기화합니다.",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.70%2B72/YorbaMobile-1.0.70-72.apk"
 }
