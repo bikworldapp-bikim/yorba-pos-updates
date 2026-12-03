@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.67",
-  "versionCode": 69,
-  "size": 150957708,
-  "sha256": "6e1d6ba8e47e71061b972aa84a478c56a2e82bd4cad28792c6623ce420cba307",
-  "notes": "모바일 POS 1.0.67+69\n\n- 수선 확인이 빠진 주문은 보관 전에 안내하고 일반 주문의 드롭오프 화면으로 연결합니다.\n- 드롭오프에서 수선 가격을 확인하고 수선 항목을 체크할 수 있습니다. Lido 및 배송 연동 주문은 Windows POS에서 확인합니다.\n",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.67%2B69/YorbaMobile-1.0.67-69.apk"
+  "versionName": "1.0.68",
+  "versionCode": 70,
+  "size": 150924100,
+  "sha256": "20fe2da65cc58e2c897001951ce276ce5810493fbd82bcc8f2095c107be28b92",
+  "notes": "모바일 POS 1.0.68+70\n\n- 주문 사진 목록에서 같은 매장의 다른 주문으로 전체 사진을 이동합니다.\n- 사진 변경은 Firebase와 Windows PC에 동기화되며 오프라인 기기는 다시 연결되면 반영됩니다.\n- 촬영 화면에서 최근 사진을 확인할 수 있습니다.\n",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.68%2B70/YorbaMobile-1.0.68-70.apk"
 }
