@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.64",
-  "versionCode": 66,
-  "size": 150908324,
-  "sha256": "d666cb4eb4bee4131080cdc3dd99b5a79b2390fbb7cf336720f79259316f612f",
-  "notes": "## 모바일 POS 1.0.64+66\n\n- Capture & Find의 사진 업로드가 저장된 Local POS 또는 Firebase 대상 설정을 따르고, 전송 중 선택된 대상을 표시합니다.\n- 로컬 POS 또는 Firebase 중 한 곳에 업로드 완료된 사진은 완료로 표시합니다.\n- 카드 배치 상세와 리뷰에서 해당 날짜의 픽업 주문을 기준으로 영수증 누락과 업로드 대기 상태를 확인합니다.\n- 영수증 촬영 완료 후 업로드 진행 상태를 확인하고, 공동 영수증과 결제 수단별 금액을 확인할 수 있습니다.\n- 픽업일 기준 영수증 검색 및 사진·영수증 관리 기능을 개선했습니다.\n",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.64%2B66/YorbaMobile-1.0.64-66.apk"
+  "versionName": "1.0.65",
+  "versionCode": 67,
+  "size": 150924800,
+  "sha256": "3096ad8b38926607f6e62f4535f6f3b16147ec983a8ab49ca64c9f74845fc2c6",
+  "notes": "모바일 POS 1.0.65+67\n\n- 카드 배치 사진을 다시 촬영해 기존 사진을 유지하며 추가하고 업로드합니다.\n- 이전 날짜에 등록된 주문 영수증을 다시 촬영할 때 확인 메시지를 표시합니다.\n",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.65%2B67/YorbaMobile-1.0.65-67.apk"
 }
