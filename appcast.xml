@@ -3,13 +3,12 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+75</title>
-      <description>## Windows POS 1.0.42+75
+      <title>Windows POS 1.0.42+76</title>
+      <description>Windows POS 1.0.42+76
 
-- 주문 사진 화면에서 같은 매장의 다른 주문번호로 전체 사진을 이동합니다.
-- Firebase와 Windows PC 간 사진 변경을 동기화하고, 연결이 끊긴 기기는 다시 연결될 때 반영합니다.
+주문 사진 목록과 드롭오프 화면에서 사진을 여러 장 선택해 같은 매장의 다른 주문으로 이동할 수 있습니다. 대상 주문에 사진이 있으면 다음 번호를 안내합니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B75/YorbaPOS-1.0.42.75-Setup.exe" sparkle:version="1.0.42.75" sparkle:os="windows" sparkle:dsaSignature="MD4CHQCU1UErGWcLjGY3Ej8Wve/+EGB12gXpR6WlpBFlAh0AtlSISs4gbjbJRgSSUnqFwjDKis+nxG0q7jfyPA==" length="25786607" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B76/YorbaPOS-1.0.42.76-Setup.exe" sparkle:version="1.0.42.76" sparkle:os="windows" sparkle:dsaSignature="MDwCHCtWkm/BKJO3s5L+PmtPWBvNAjzwHYzIQBGo45gCHB9aDSN4fUP6lHgf0uuoCPwGs+graeIb8kIQui8=" length="25802651" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
