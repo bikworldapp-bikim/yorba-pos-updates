@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+77",
+  "tag_name": "v1.0.42+81",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+77\n\n사진 선택 이동에서 사진 준비, Firebase 이동, 이 PC 반영 단계를 표시합니다. 같은 촬영 기록으로 확인된 원본과 로컬 백업은 한 장으로 표시하고 같은 번호로 이동합니다.\n"
+  "body": "## Customer credit and discount updates\n\n- Administrators can add customer credit by entering an amount, reason and optional memo. Other requires a memo.\n- Credit additions and discount changes are committed with the customer Save button. Leaving with unsaved credit or discount changes offers Save, Leave without saving, or Cancel.\n- Customer discount rate 1 supports editable start/end dates; an empty end date has no expiration. The 10% / 1 Year shortcut fills the dates automatically.\n- Customer history combines discount changes with credit additions, payments and reversals, with All / Discount / Credit filters.\n- Credit payment reversals preserve the original usage record and append a reversal entry.\n- Customer credit and discount action buttons are visible to administrators only.\n\nExisting customer balances and discounts are retained. Prior discount changes are not reconstructed retroactively.\n"
 }
