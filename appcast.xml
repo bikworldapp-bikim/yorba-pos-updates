@@ -3,12 +3,19 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+77</title>
-      <description>Windows POS 1.0.42+77
+      <title>Windows POS 1.0.42+81</title>
+      <description>## Customer credit and discount updates
 
-사진 선택 이동에서 사진 준비, Firebase 이동, 이 PC 반영 단계를 표시합니다. 같은 촬영 기록으로 확인된 원본과 로컬 백업은 한 장으로 표시하고 같은 번호로 이동합니다.
+- Administrators can add customer credit by entering an amount, reason and optional memo. Other requires a memo.
+- Credit additions and discount changes are committed with the customer Save button. Leaving with unsaved credit or discount changes offers Save, Leave without saving, or Cancel.
+- Customer discount rate 1 supports editable start/end dates; an empty end date has no expiration. The 10% / 1 Year shortcut fills the dates automatically.
+- Customer history combines discount changes with credit additions, payments and reversals, with All / Discount / Credit filters.
+- Credit payment reversals preserve the original usage record and append a reversal entry.
+- Customer credit and discount action buttons are visible to administrators only.
+
+Existing customer balances and discounts are retained. Prior discount changes are not reconstructed retroactively.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B77/YorbaPOS-1.0.42.77-Setup.exe" sparkle:version="1.0.42.77" sparkle:os="windows" sparkle:dsaSignature="MD0CHDvMCdf0Jwgheb9eSbfibWYzyQ2DrSxkcFR+AUoCHQCYvjpQUIFbsrtmTFAyygQEnW/Rsr13fkTqJIfs" length="25807009" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B81/YorbaPOS-1.0.42.81-Setup.exe" sparkle:version="1.0.42.81" sparkle:os="windows" sparkle:dsaSignature="MD0CHBKBmi8oJf0G4ZrqtSr1AvW5UsUfDtzq5105IbQCHQCIxxeHgRGNv5iy/Q1HETwR5bWnITm7lLgYeaGN" length="23365806" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
