@@ -3,19 +3,19 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+81</title>
-      <description>## Customer credit and discount updates
+      <title>Windows POS 1.0.42+82</title>
+      <description>## Windows POS 1.0.42+82
 
-- Administrators can add customer credit by entering an amount, reason and optional memo. Other requires a memo.
-- Credit additions and discount changes are committed with the customer Save button. Leaving with unsaved credit or discount changes offers Save, Leave without saving, or Cancel.
-- Customer discount rate 1 supports editable start/end dates; an empty end date has no expiration. The 10% / 1 Year shortcut fills the dates automatically.
-- Customer history combines discount changes with credit additions, payments and reversals, with All / Discount / Credit filters.
-- Credit payment reversals preserve the original usage record and append a reversal entry.
-- Customer credit and discount action buttons are visible to administrators only.
+Restores features present in build 77 that were omitted from builds 78–81, while retaining the new customer credit and discount functions.
 
-Existing customer balances and discounts are retained. Prior discount changes are not reconstructed retroactively.
+- Restore draggable drop-off column widths, item grid columns/rows, garment and option drag actions, percentage upcharges, and device-specific catalog source selection.
+- Restore local data queries, synchronization checkpoints, sales summary initialization, receipt batch linking and coverage, grouped receipt/payment handling, price-list selections and QR codes, and the updated garment icons.
+- Restore the exit confirmation and the picked-up-order restriction dialog.
+- Retain date-limited customer discounts, administrator credit additions with reasons/memos, combined history, Save-button commits, unsaved-change prompts, and credit payment/reversal history.
+
+No customer/order data migration is performed by this release. Existing local settings are reused.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B81/YorbaPOS-1.0.42.81-Setup.exe" sparkle:version="1.0.42.81" sparkle:os="windows" sparkle:dsaSignature="MD0CHBKBmi8oJf0G4ZrqtSr1AvW5UsUfDtzq5105IbQCHQCIxxeHgRGNv5iy/Q1HETwR5bWnITm7lLgYeaGN" length="23365806" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B82/YorbaPOS-1.0.42.82-Setup.exe" sparkle:version="1.0.42.82" sparkle:os="windows" sparkle:dsaSignature="MDwCHER1upG01DHvAE3Y0gqmoRWGR7mU1R3pWvZlm4ECHFCteSsvCsiTZh/NJcRqSwbehoW6lWcFFs5MOrk=" length="25824114" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
