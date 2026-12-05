@@ -3,19 +3,19 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+82</title>
-      <description>## Windows POS 1.0.42+82
+      <title>Windows POS 1.0.42+85</title>
+      <description>Windows POS 1.0.42+85
 
-Restores features present in build 77 that were omitted from builds 78–81, while retaining the new customer credit and discount functions.
+- Customer Set discount: selectable percentage (default 10%), duration of 3–12 months (default 6), and editable minimum order amount (default $30).
+- The customer condition checkbox enables both the date window and minimum order requirement. When unchecked, the normal discount rate applies regardless of dates or order amount.
+- Minimum order eligibility uses the item subtotal before discounts, excluding pickup/delivery fees. Customer condition changes are saved with the customer and recorded in discount history.
+- Dropoff: an Apply checkbox to the right of Discount 1 lets staff skip that discount for the current order only. Discount 2 and the customer's discount settings remain unchanged.
+- The order setting is saved and restored. Existing orders without the new field default to discount enabled; checked corresponds to discount1Disabled=false.
+- Preserves the restored dropoff column resizing and item grid layout features from build 82.
 
-- Restore draggable drop-off column widths, item grid columns/rows, garment and option drag actions, percentage upcharges, and device-specific catalog source selection.
-- Restore local data queries, synchronization checkpoints, sales summary initialization, receipt batch linking and coverage, grouped receipt/payment handling, price-list selections and QR codes, and the updated garment icons.
-- Restore the exit confirmation and the picked-up-order restriction dialog.
-- Retain date-limited customer discounts, administrator credit additions with reasons/memos, combined history, Save-button commits, unsaved-change prompts, and credit payment/reversal history.
-
-No customer/order data migration is performed by this release. Existing local settings are reused.
+Validation: Windows release build and installed file hashes verified. Build 84: 37 focused tests passed. Build 85: 16 focused tests passed, including legacy defaults, checkbox behavior, totals, and preservation of Discount 2.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B82/YorbaPOS-1.0.42.82-Setup.exe" sparkle:version="1.0.42.82" sparkle:os="windows" sparkle:dsaSignature="MDwCHER1upG01DHvAE3Y0gqmoRWGR7mU1R3pWvZlm4ECHFCteSsvCsiTZh/NJcRqSwbehoW6lWcFFs5MOrk=" length="25824114" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B85/YorbaPOS-1.0.42.85-Setup.exe" sparkle:version="1.0.42.85" sparkle:os="windows" sparkle:dsaSignature="MDwCHGC50qSgqnzMHgX/OFoeM/pA+XcXE83H/PjZhPACHACjlc6kD6UNKLMQpMbVzUlZRLET+LDwLmf0NwU=" length="25830194" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
