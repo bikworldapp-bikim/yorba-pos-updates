@@ -3,19 +3,16 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+85</title>
-      <description>Windows POS 1.0.42+85
+      <title>Windows POS 1.0.42+86</title>
+      <description>Windows POS 1.0.42+86
 
-- Customer Set discount: selectable percentage (default 10%), duration of 3–12 months (default 6), and editable minimum order amount (default $30).
-- The customer condition checkbox enables both the date window and minimum order requirement. When unchecked, the normal discount rate applies regardless of dates or order amount.
-- Minimum order eligibility uses the item subtotal before discounts, excluding pickup/delivery fees. Customer condition changes are saved with the customer and recorded in discount history.
-- Dropoff: an Apply checkbox to the right of Discount 1 lets staff skip that discount for the current order only. Discount 2 and the customer's discount settings remain unchanged.
-- The order setting is saved and restored. Existing orders without the new field default to discount enabled; checked corresponds to discount1Disabled=false.
-- Preserves the restored dropoff column resizing and item grid layout features from build 82.
+- Drop-off: selecting Base, Press Only, Alteration Only, or Laundry Only immediately applies the service and closes the dialog. The extra Apply step is removed; Cancel leaves the service unchanged.
+- Preserves customer discount conditions, per-order Discount 1 Apply selection, credit/history, and drop-off layout controls from build 85.
+- Local photo server implementation is unchanged.
 
-Validation: Windows release build and installed file hashes verified. Build 84: 37 focused tests passed. Build 85: 16 focused tests passed, including legacy defaults, checkbox behavior, totals, and preservation of Discount 2.
+Validation: 4 service selection and pricing tests passed; source manifest matches the tested local build.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B85/YorbaPOS-1.0.42.85-Setup.exe" sparkle:version="1.0.42.85" sparkle:os="windows" sparkle:dsaSignature="MDwCHGC50qSgqnzMHgX/OFoeM/pA+XcXE83H/PjZhPACHACjlc6kD6UNKLMQpMbVzUlZRLET+LDwLmf0NwU=" length="25830194" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B86/YorbaPOS-1.0.42.86-Setup.exe" sparkle:version="1.0.42.86" sparkle:os="windows" sparkle:dsaSignature="MD0CHQDCHvzKmJZN08PyBE82/vs2RGR5GhMmuzslEX3TAhw2dBz2vw5VYklvrXrGExZ+X6lr22nRDxdTvXFK" length="25828137" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
