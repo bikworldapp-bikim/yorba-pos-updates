@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+86",
+  "tag_name": "v1.0.42+87",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+86\n\n- Drop-off: selecting Base, Press Only, Alteration Only, or Laundry Only immediately applies the service and closes the dialog. The extra Apply step is removed; Cancel leaves the service unchanged.\n- Preserves customer discount conditions, per-order Discount 1 Apply selection, credit/history, and drop-off layout controls from build 85.\n- Local photo server implementation is unchanged.\n\nValidation: 4 service selection and pricing tests passed; source manifest matches the tested local build.\n"
+  "body": "Windows POS 1.0.42+87\n\n- Drop-off garment cards: small mouse movement (up to 8 logical pixels) remains a click. Deliberate movement beyond 8 pixels starts a drag.\n- Preserves double-click, stationary long-press, touch behavior, and garment drag/drop actions.\n- Includes service selection immediate apply from build 86 and existing discount features.\n\nValidation: 17 focused gesture and garment replacement tests passed.\n"
 }
