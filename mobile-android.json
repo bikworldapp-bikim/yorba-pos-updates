@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.73",
-  "versionCode": 75,
-  "size": 150956868,
-  "sha256": "39d2b46c9061ecb3a485b06a8dda8efad78de60d0c70de4d183808fcb8008942",
-  "notes": "모바일 POS 1.0.73+75\n\n- 영수증 배치 재촬영 시 서버 조회가 12초 이상 지연되면 안내와 Retry 버튼을 표시합니다.\n- 배치 목록 로딩 중에도 재촬영 버튼을 사용할 수 있습니다.\n- 중복 클릭과 늦은 서버 응답으로 인한 재촬영 오류를 방지합니다.\n- 기존 배치 사진을 보존합니다.\n",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.73%2B75/YorbaMobile-1.0.73-75.apk"
+  "versionName": "1.0.74",
+  "versionCode": 76,
+  "size": 151137176,
+  "sha256": "9c50f2c1b4dc60d23d05741f2cd8c49d11714004df37aeeda5a44b83499d237d",
+  "notes": "모바일 POS 1.0.74+76\n\n- 고객 할인율, 시작/종료일, 최소 주문금액 조건을 PC와 동일하게 적용합니다.\n- Set discount 기본값: 10%, 6개월, $30. 기간은 3~12개월이며 할인율과 최소금액을 수정할 수 있습니다.\n- 조건 체크를 해제하면 주문금액과 기간에 관계없이 기본 할인율을 적용합니다.\n- Discount 1 오른쪽 체크를 해제하면 해당 주문의 Discount 1만 제외합니다. Discount 2는 유지합니다.\n- 기존 주문은 저장된 할인율, 최소금액 조건, 할인 제외 상태를 유지하며 레거시 주문은 기본 적용합니다.\n- 고객 할인 변경은 저장 버튼을 누를 때 이력과 함께 기록합니다. 미저장 변경 확인 및 다른 기기 수정 충돌 검사를 추가했습니다.\n- 기존 영수증 재촬영 Retry/시간 제한 수정은 유지합니다.\n",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.74%2B76/YorbaMobile-1.0.74-76.apk"
 }
