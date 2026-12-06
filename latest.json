@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+87",
+  "tag_name": "v1.0.42+88",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+87\n\n- Drop-off garment cards: small mouse movement (up to 8 logical pixels) remains a click. Deliberate movement beyond 8 pixels starts a drag.\n- Preserves double-click, stationary long-press, touch behavior, and garment drag/drop actions.\n- Includes service selection immediate apply from build 86 and existing discount features.\n\nValidation: 17 focused gesture and garment replacement tests passed.\n"
+  "body": "Windows POS 1.0.42+88\n\n- Inventory Check: click an order number in either list to open its order editor. Returning refreshes the list while preserving scans.\n- Removed Finish check. Previous completed checks resume scanning without clearing history. Refresh and New check remain available.\n- Includes the garment click/drag improvement from build 87.\n\nValidation: 9 inventory tests passed, including restored completed checks, order links, and small/large layouts.\n"
 }
