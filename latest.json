@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+88",
+  "tag_name": "v1.0.42+89",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+88\n\n- Inventory Check: click an order number in either list to open its order editor. Returning refreshes the list while preserving scans.\n- Removed Finish check. Previous completed checks resume scanning without clearing history. Refresh and New check remain available.\n- Includes the garment click/drag improvement from build 87.\n\nValidation: 9 inventory tests passed, including restored completed checks, order links, and small/large layouts.\n"
+  "body": "Windows POS 1.0.42+89\n\n- 메인 주문 목록에서 이 PC에 옷 사진이 있는 주문에 사진 버튼을 표시합니다. 버튼은 로컬 사진만 조회하고 엽니다.\n- 로컬 사진 등록·삭제·이동 시 사진 버튼이 자동 갱신됩니다.\n- 리도 모바일에서 클라우드로 올린 옷 사진을 백그라운드에서 이 PC로 다운로드합니다. 최초 동기화는 최근 14일 업로드 자료부터 처리합니다.\n- 매장 전환 시 사진 동기화 대상도 전환합니다. 요바의 기존 로컬 사진 수신 방식은 유지합니다.\n- 영수증은 기존의 백그라운드 다운로드·로컬 열기 방식을 유지합니다. 사진 자동 삭제 설정은 변경하지 않습니다.\n\nMain order-list photo buttons use local files only and refresh when the local photo index changes. Lido mobile uploads now download in the background; initial synchronization covers available uploads from the past 14 days. Switching stores also switches photo synchronization. Existing Yorba local uploads, receipt archival, and retention settings are preserved.\n\nValidation: 16 focused tests passed, including local photo updates, mobile download metadata validation, receipt storage, and store-isolated synchronization. Windows release build and installer are verified before publishing.\n"
 }
