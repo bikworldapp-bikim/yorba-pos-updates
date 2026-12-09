@@ -3,16 +3,20 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+88</title>
-      <description>Windows POS 1.0.42+88
+      <title>Windows POS 1.0.42+89</title>
+      <description>Windows POS 1.0.42+89
 
-- Inventory Check: click an order number in either list to open its order editor. Returning refreshes the list while preserving scans.
-- Removed Finish check. Previous completed checks resume scanning without clearing history. Refresh and New check remain available.
-- Includes the garment click/drag improvement from build 87.
+- 메인 주문 목록에서 이 PC에 옷 사진이 있는 주문에 사진 버튼을 표시합니다. 버튼은 로컬 사진만 조회하고 엽니다.
+- 로컬 사진 등록·삭제·이동 시 사진 버튼이 자동 갱신됩니다.
+- 리도 모바일에서 클라우드로 올린 옷 사진을 백그라운드에서 이 PC로 다운로드합니다. 최초 동기화는 최근 14일 업로드 자료부터 처리합니다.
+- 매장 전환 시 사진 동기화 대상도 전환합니다. 요바의 기존 로컬 사진 수신 방식은 유지합니다.
+- 영수증은 기존의 백그라운드 다운로드·로컬 열기 방식을 유지합니다. 사진 자동 삭제 설정은 변경하지 않습니다.
 
-Validation: 9 inventory tests passed, including restored completed checks, order links, and small/large layouts.
+Main order-list photo buttons use local files only and refresh when the local photo index changes. Lido mobile uploads now download in the background; initial synchronization covers available uploads from the past 14 days. Switching stores also switches photo synchronization. Existing Yorba local uploads, receipt archival, and retention settings are preserved.
+
+Validation: 16 focused tests passed, including local photo updates, mobile download metadata validation, receipt storage, and store-isolated synchronization. Windows release build and installer are verified before publishing.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B88/YorbaPOS-1.0.42.88-Setup.exe" sparkle:version="1.0.42.88" sparkle:os="windows" sparkle:dsaSignature="MD4CHQCjmzQJ8nTxwxen/x1AGvhbTV4k05dhHlXn0zC7Ah0AsborvY4w6fx7vPTxaeQKU5QLfAp9Sbf4D26Onw==" length="25831815" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B89/YorbaPOS-1.0.42.89-Setup.exe" sparkle:version="1.0.42.89" sparkle:os="windows" sparkle:dsaSignature="MD0CHGZtj0wpJ+NLK6dDQItBv9BxVzG9TWYRExSXzP4CHQCzrHK8bHKGc8dlGs42lKnZOCX3nVPGzBCccTD9" length="25837101" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
