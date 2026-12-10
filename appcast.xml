@@ -3,20 +3,20 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+89</title>
-      <description>Windows POS 1.0.42+89
+      <title>Windows POS 1.0.42+90</title>
+      <description>Windows POS 1.0.42+90
 
-- 메인 주문 목록에서 이 PC에 옷 사진이 있는 주문에 사진 버튼을 표시합니다. 버튼은 로컬 사진만 조회하고 엽니다.
-- 로컬 사진 등록·삭제·이동 시 사진 버튼이 자동 갱신됩니다.
-- 리도 모바일에서 클라우드로 올린 옷 사진을 백그라운드에서 이 PC로 다운로드합니다. 최초 동기화는 최근 14일 업로드 자료부터 처리합니다.
-- 매장 전환 시 사진 동기화 대상도 전환합니다. 요바의 기존 로컬 사진 수신 방식은 유지합니다.
-- 영수증은 기존의 백그라운드 다운로드·로컬 열기 방식을 유지합니다. 사진 자동 삭제 설정은 변경하지 않습니다.
+- 미디어 자동 정리에 ‘이 PC에서 클라우드 자동 정리’ 스위치를 추가했습니다. 기본값은 꺼짐이며 PC별로 저장됩니다. 정리 담당 PC 한 대에서만 켜세요.
+- 스위치가 꺼진 PC는 주문·보관 사진 및 영수증의 클라우드 자동 정리를 실행하지 않습니다. 진행 중인 정리도 다음 삭제 전에 스위치를 다시 확인합니다.
+- 각 PC의 로컬 사진 보관기간은 그대로 유지됩니다. 영수증 클라우드 정리는 PC 스위치와 해당 매장 영수증 자동 정리 설정이 모두 켜져 있어야 실행됩니다.
+- 문자 첨부파일의 서버 자동 삭제는 별도 정책이며 이 PC 스위치의 적용 대상이 아닙니다. 수동으로 요청한 사진 삭제 기능도 별개입니다.
+- Storage List에서 보이드 날짜 또는 사유가 있는 주문을 제외합니다. 수량·잔액 합계와 인쇄 목록에도 동일하게 적용됩니다. 주문 원본과 보이드 이력은 유지합니다.
 
-Main order-list photo buttons use local files only and refresh when the local photo index changes. Lido mobile uploads now download in the background; initial synchronization covers available uploads from the past 14 days. Switching stores also switches photo synchronization. Existing Yorba local uploads, receipt archival, and retention settings are preserved.
+Adds a local, default-off cloud auto-cleanup switch. Enable it only on the PC responsible for automatic cloud photo cleanup. Order/storage photos and receipt cloud cleanup obey this switch; receipt cleanup additionally requires its existing store setting. Local retention is unchanged. Server-managed message attachment retention and explicitly requested manual deletion are separate.
 
-Validation: 16 focused tests passed, including local photo updates, mobile download metadata validation, receipt storage, and store-isolated synchronization. Windows release build and installer are verified before publishing.
+Voided orders are excluded from Storage List, quantity/balance totals, and printed lists without deleting order history.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B89/YorbaPOS-1.0.42.89-Setup.exe" sparkle:version="1.0.42.89" sparkle:os="windows" sparkle:dsaSignature="MD0CHGZtj0wpJ+NLK6dDQItBv9BxVzG9TWYRExSXzP4CHQCzrHK8bHKGc8dlGs42lKnZOCX3nVPGzBCccTD9" length="25837101" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B90/YorbaPOS-1.0.42.90-Setup.exe" sparkle:version="1.0.42.90" sparkle:os="windows" sparkle:dsaSignature="MD0CHQC3SgPS7il72ydTy8OmdrSRoaErGJZr4US4RBpwAhwQJZB9HU7Nw9bHPqJofMCKLYEaYgcw2r+qF5le" length="25837628" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
