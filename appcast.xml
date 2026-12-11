@@ -3,15 +3,16 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+91</title>
-      <description>Windows POS 1.0.42+91
+      <title>Windows POS 1.0.42+92</title>
+      <description>Windows POS 1.0.42+92
 
-- Main order list: Due dates within two business days, including today and overdue dates, appear in red. Business days exclude weekends and configured holidays.
-- Store Hours Analysis: show 30-minute intervals and hide intervals without activity. Select an interval to see its drop-off and pickup order details.
-- Increase text size by two points in Store Hours Analysis and its order-details dialog.
-- Retains the PC-specific cloud cleanup switch and void-order exclusions from Storage List introduced in the previous release.
+- Drop-off: add All, Color, Stain, and Material quick filters using existing upcharge names.
+- Display color options in the shared upcharge row, retaining their color appearance.
+- Always show both upcharge and alteration rows. Remove panel visibility buttons and Single/Multiple switch; legacy visibility settings no longer hide either row.
+- Keep existing option names, prices, and saved orders unchanged.
+- Includes the Due-date highlighting and 30-minute Store Hours Analysis improvements from +91.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B91/YorbaPOS-1.0.42.91-Setup.exe" sparkle:version="1.0.42.91" sparkle:os="windows" sparkle:dsaSignature="MDwCHEBl1QvIwzbRNAaDRxYpzW/4Rn4klCp+CKomLl4CHFpga235XJ3bOjckhxtA/DpvMLrbcvvQX3VRCqs=" length="25841826" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B92/YorbaPOS-1.0.42.92-Setup.exe" sparkle:version="1.0.42.92" sparkle:os="windows" sparkle:dsaSignature="MDwCHAxyA7kKk36ZMHSsSvB7CfrN/vpe8WcBnh5LYp0CHHSDhCng1eVd8d9EtN9LmjVy5Aax2hTJegn3UQ4=" length="25842996" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
