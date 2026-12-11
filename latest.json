@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+92",
+  "tag_name": "v1.0.42+93",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+92\n\n- Drop-off: add All, Color, Stain, and Material quick filters using existing upcharge names.\n- Display color options in the shared upcharge row, retaining their color appearance.\n- Always show both upcharge and alteration rows. Remove panel visibility buttons and Single/Multiple switch; legacy visibility settings no longer hide either row.\n- Keep existing option names, prices, and saved orders unchanged.\n- Includes the Due-date highlighting and 30-minute Store Hours Analysis improvements from +91.\n"
+  "body": "Windows POS 1.0.42+93\n\n- Store Hours Analysis: clarify that average sales are per 30-minute interval per day, not an hourly rate. Calculation is unchanged.\n- Customer information: add Locker user checkbox, saved with the customer Save button to Firebase and local customer backup. Prompt before leaving with unsaved locker changes.\n- Exclude customers marked Locker user in local customer data from Store Hours Analysis drop-offs, pickups, customers, sales, and interval order lists.\n- Explain the earlier-closing review and data checks in Korean.\n- Retains the upcharge keyword filters and always-visible upcharge/alteration rows from +92.\n"
 }
