@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+90",
+  "tag_name": "v1.0.42+91",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+90\n\n- 미디어 자동 정리에 ‘이 PC에서 클라우드 자동 정리’ 스위치를 추가했습니다. 기본값은 꺼짐이며 PC별로 저장됩니다. 정리 담당 PC 한 대에서만 켜세요.\n- 스위치가 꺼진 PC는 주문·보관 사진 및 영수증의 클라우드 자동 정리를 실행하지 않습니다. 진행 중인 정리도 다음 삭제 전에 스위치를 다시 확인합니다.\n- 각 PC의 로컬 사진 보관기간은 그대로 유지됩니다. 영수증 클라우드 정리는 PC 스위치와 해당 매장 영수증 자동 정리 설정이 모두 켜져 있어야 실행됩니다.\n- 문자 첨부파일의 서버 자동 삭제는 별도 정책이며 이 PC 스위치의 적용 대상이 아닙니다. 수동으로 요청한 사진 삭제 기능도 별개입니다.\n- Storage List에서 보이드 날짜 또는 사유가 있는 주문을 제외합니다. 수량·잔액 합계와 인쇄 목록에도 동일하게 적용됩니다. 주문 원본과 보이드 이력은 유지합니다.\n\nAdds a local, default-off cloud auto-cleanup switch. Enable it only on the PC responsible for automatic cloud photo cleanup. Order/storage photos and receipt cloud cleanup obey this switch; receipt cleanup additionally requires its existing store setting. Local retention is unchanged. Server-managed message attachment retention and explicitly requested manual deletion are separate.\n\nVoided orders are excluded from Storage List, quantity/balance totals, and printed lists without deleting order history.\n"
+  "body": "Windows POS 1.0.42+91\n\n- Main order list: Due dates within two business days, including today and overdue dates, appear in red. Business days exclude weekends and configured holidays.\n- Store Hours Analysis: show 30-minute intervals and hide intervals without activity. Select an interval to see its drop-off and pickup order details.\n- Increase text size by two points in Store Hours Analysis and its order-details dialog.\n- Retains the PC-specific cloud cleanup switch and void-order exclusions from Storage List introduced in the previous release.\n"
 }
