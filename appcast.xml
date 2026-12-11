@@ -3,16 +3,16 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+92</title>
-      <description>Windows POS 1.0.42+92
+      <title>Windows POS 1.0.42+93</title>
+      <description>Windows POS 1.0.42+93
 
-- Drop-off: add All, Color, Stain, and Material quick filters using existing upcharge names.
-- Display color options in the shared upcharge row, retaining their color appearance.
-- Always show both upcharge and alteration rows. Remove panel visibility buttons and Single/Multiple switch; legacy visibility settings no longer hide either row.
-- Keep existing option names, prices, and saved orders unchanged.
-- Includes the Due-date highlighting and 30-minute Store Hours Analysis improvements from +91.
+- Store Hours Analysis: clarify that average sales are per 30-minute interval per day, not an hourly rate. Calculation is unchanged.
+- Customer information: add Locker user checkbox, saved with the customer Save button to Firebase and local customer backup. Prompt before leaving with unsaved locker changes.
+- Exclude customers marked Locker user in local customer data from Store Hours Analysis drop-offs, pickups, customers, sales, and interval order lists.
+- Explain the earlier-closing review and data checks in Korean.
+- Retains the upcharge keyword filters and always-visible upcharge/alteration rows from +92.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B92/YorbaPOS-1.0.42.92-Setup.exe" sparkle:version="1.0.42.92" sparkle:os="windows" sparkle:dsaSignature="MDwCHAxyA7kKk36ZMHSsSvB7CfrN/vpe8WcBnh5LYp0CHHSDhCng1eVd8d9EtN9LmjVy5Aax2hTJegn3UQ4=" length="25842996" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B93/YorbaPOS-1.0.42.93-Setup.exe" sparkle:version="1.0.42.93" sparkle:os="windows" sparkle:dsaSignature="MD4CHQCNPKA8ye/KuyaB157Mm5lMsB6lQUBPPEgj1yi/Ah0Awi1gNGiHaNkZnHtSIUGz3/BEuGQgCVn/1qHYzA==" length="25846460" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
