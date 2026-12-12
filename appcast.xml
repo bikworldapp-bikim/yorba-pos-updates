@@ -3,16 +3,16 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+93</title>
-      <description>Windows POS 1.0.42+93
+      <title>Windows POS 1.0.42+94</title>
+      <description>Windows POS 1.0.42+94
 
-- Store Hours Analysis: clarify that average sales are per 30-minute interval per day, not an hourly rate. Calculation is unchanged.
-- Customer information: add Locker user checkbox, saved with the customer Save button to Firebase and local customer backup. Prompt before leaving with unsaved locker changes.
-- Exclude customers marked Locker user in local customer data from Store Hours Analysis drop-offs, pickups, customers, sales, and interval order lists.
-- Explain the earlier-closing review and data checks in Korean.
-- Retains the upcharge keyword filters and always-visible upcharge/alteration rows from +92.
+- Customer messaging: select this customer's local garment photos or receipt photos from the attachment menu, with image previews and order numbers.
+- Local photo selection uses the selected store's local order backups and photo archive; no cloud photo lookup is needed for these choices.
+- Use the latest order customer association. Exclude receipts shared with other customers, deleted local receipts, and card batch reports.
+- Keep the existing three-image / 4.5 MB attachment limit. Selected photos are attached to the draft; sending still requires the Send button.
+- Retains existing photo-server and computer-file attachment choices.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B93/YorbaPOS-1.0.42.93-Setup.exe" sparkle:version="1.0.42.93" sparkle:os="windows" sparkle:dsaSignature="MD4CHQCNPKA8ye/KuyaB157Mm5lMsB6lQUBPPEgj1yi/Ah0Awi1gNGiHaNkZnHtSIUGz3/BEuGQgCVn/1qHYzA==" length="25846460" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B94/YorbaPOS-1.0.42.94-Setup.exe" sparkle:version="1.0.42.94" sparkle:os="windows" sparkle:dsaSignature="MD0CHBqSPboQibFwz9oztBhVKtXry5AA5IIiKONCWPQCHQDKhUtNY8han6zyBrOmH1YoxgSpxA7aymC8O7bJ" length="25847988" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
