@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+93",
+  "tag_name": "v1.0.42+94",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+93\n\n- Store Hours Analysis: clarify that average sales are per 30-minute interval per day, not an hourly rate. Calculation is unchanged.\n- Customer information: add Locker user checkbox, saved with the customer Save button to Firebase and local customer backup. Prompt before leaving with unsaved locker changes.\n- Exclude customers marked Locker user in local customer data from Store Hours Analysis drop-offs, pickups, customers, sales, and interval order lists.\n- Explain the earlier-closing review and data checks in Korean.\n- Retains the upcharge keyword filters and always-visible upcharge/alteration rows from +92.\n"
+  "body": "Windows POS 1.0.42+94\n\n- Customer messaging: select this customer's local garment photos or receipt photos from the attachment menu, with image previews and order numbers.\n- Local photo selection uses the selected store's local order backups and photo archive; no cloud photo lookup is needed for these choices.\n- Use the latest order customer association. Exclude receipts shared with other customers, deleted local receipts, and card batch reports.\n- Keep the existing three-image / 4.5 MB attachment limit. Selected photos are attached to the draft; sending still requires the Send button.\n- Retains existing photo-server and computer-file attachment choices.\n"
 }
