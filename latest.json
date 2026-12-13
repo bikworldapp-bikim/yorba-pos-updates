@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+94",
+  "tag_name": "v1.0.42+101",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+94\n\n- Customer messaging: select this customer's local garment photos or receipt photos from the attachment menu, with image previews and order numbers.\n- Local photo selection uses the selected store's local order backups and photo archive; no cloud photo lookup is needed for these choices.\n- Use the latest order customer association. Exclude receipts shared with other customers, deleted local receipts, and card batch reports.\n- Keep the existing three-image / 4.5 MB attachment limit. Selected photos are attached to the draft; sending still requires the Send button.\n- Retains existing photo-server and computer-file attachment choices.\n"
+  "body": "Windows POS 1.0.42+101\n\n- 기존 프론트 앱과 함께 사용할 수 있는 로컬 고객용 PWA를 제공합니다. 기존 프론트 앱과 POS 간 Firebase 동기화 방식은 유지합니다.\n- Utility의 로컬 서버 화면에서 사진 서버와 PWA 연결을 함께 관리합니다. 인증서 자동 준비, 태블릿 설치 안내 QR, 기기 등록 QR, 주소 복사를 지원합니다.\n- 신규 고객 전화번호 입력 규칙을 적용하고, First / 선택 Middle / Last 이름을 공백으로 합쳐 POS에 전달합니다.\n- Reset은 전화번호 입력 화면으로 돌아갑니다. 미사용 대기시간 이후에는 고객 정보를 초기화하고 QR·광고 화면으로 전환합니다.\n- 앱바 중앙 QR / Ads 바로가기와 광고 Back·Pause/Play·Next 버튼을 제공합니다. 전화번호 입력 화면의 빈 공간을 줄이고 QWERTY 이름 키보드와 매장별 안내를 복원합니다.\n- 고객 주문 목록에서 최신 주문의 옷 사진을 미리 불러와 썸네일과 진행 상태로 표시합니다. 다른 주문 사진은 버튼으로 확인하며 고객 사진은 프론트 기기에 영구 저장하지 않습니다.\n- 기존 프론트와 새 PWA의 고객 요청을 POS에서 함께 확인하고, 인보이스·고객정보 방송을 두 방식에 전달합니다.\n\n새 PWA는 메인 POS에서 별도 연결 준비가 필요합니다. 각 태블릿은 처음 한 번 해당 POS 인증서 설치와 기기 등록을 진행하세요. 기존 사진 업로드의 HTTP 주소와 PIN 방식은 유지됩니다.\n이미 등록한 PWA는 POS 업데이트 후 새로고침하고 광고 화면에서 Update available을 눌러 화면 업데이트를 적용하세요.\n"
 }
