@@ -3,17 +3,17 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+103</title>
-      <description>Windows POS 1.0.42+103
+      <title>Windows POS 1.0.42+104</title>
+      <description>Windows POS 1.0.42+104
 
-- 고객용 PWA가 화면에 열려 있는 동안 Screen Wake Lock을 사용해 화면 켜짐을 유지합니다. 고객 조작이 없어 광고 화면으로 전환된 뒤에도 유지됩니다.
-- 고객 미사용 시간은 고객 정보 초기화와 광고 전환에만 적용되며 화면 켜짐 유지와 별개로 동작합니다.
-- 다른 앱에서 PWA로 돌아오면 화면 켜짐 유지를 다시 요청합니다. 화면 켜짐이 해제되거나 거부되면 재시도하며 Keep screen on 버튼으로 수동 재시도할 수 있습니다.
-- 102 버전의 터치 기기 기본 키보드 표시 방지, 화면 숫자·이름 키보드, 전체화면 기능을 모두 포함합니다.
+- Android 고객용 PWA에서 전화번호·이름 칸에 포커스가 갈 때 기본 키보드가 나타날 수 있는 입력 경로를 수정했습니다.
+- 고객 입력란을 편집 가능한 HTML input 대신 화면 키패드로 값을 넣는 선택 영역으로 변경했습니다. 전화번호·이름 검색, 신규 등록과 First/Middle/Last 입력에 적용됩니다.
+- 기기 감지나 inputmode 설정에 의존하지 않습니다. PC의 물리 키보드 입력·삭제·커서 이동도 별도 키 처리로 지원합니다.
+- 화면 켜짐 유지, 전체화면, 기존 프론트 앱 호환 등 103 버전 기능을 모두 포함합니다.
 
-POS 업데이트 후 PWA를 새로고침하고 광고 화면에서 Update available을 눌러 적용하세요. 브라우저·Android 절전 정책이나 사용자가 전원 버튼으로 화면을 끄는 동작까지 웹앱이 강제 변경할 수는 없습니다.
+POS 업데이트 후 PWA를 새로고침하고 QR/광고 화면의 Update available을 눌러 새 화면을 적용하세요. 최초 기기 등록의 기기 이름 입력란은 직원용 입력이므로 기본 키보드를 사용할 수 있습니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B103/YorbaPOS-1.0.42.103-Setup.exe" sparkle:version="1.0.42.103" sparkle:os="windows" sparkle:dsaSignature="MD0CHGy3ySSJsFyrPZKSxruhKeZK3ONOGQCL/FR0rIICHQCRP7czt9JYli0aXFmFn8RIusCfmyAiogDl3dSq" length="25956092" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B104/YorbaPOS-1.0.42.104-Setup.exe" sparkle:version="1.0.42.104" sparkle:os="windows" sparkle:dsaSignature="MDwCHCKkiQ9SKf3ViE6CQG8jAPB02Rx/jDPuIyOJrxUCHDkWBVxDg04nFuJCRG8J6vAmlTLrcpUYD1MI4LY=" length="25956737" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
