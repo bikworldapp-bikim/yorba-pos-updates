@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+119",
+  "tag_name": "v1.0.42+120",
   "draft": false,
   "prerelease": false,
-  "body": "Invoice printing displays customer name, phone number, item count, and due date for 10 seconds, then opens that customer’s pickup/order screen without sending another arrival request.\n\nOrder prices are visible only when Final Price is checked. Provisional balances are omitted from the local customer API, totals, and payment selection. Removed the FINAL placeholder.\n\nThe existing PWA and Android Front Plus app remain supported. After updating the main POS, use the PWA update button when available. No Android reinstall is required; the unchanged APK is included in the installer.\n\nLocal server settings now show one enlarged QR at a time when its button is pressed, preventing cameras from scanning a neighboring code. Copy links and connection options remain available.\n"
+  "body": "Receipt choice is now on the payment-method screen for every method, including split payments. Neither option is preselected; customers must choose receipt needed or not needed before continuing. Changing the payment method starts with neither option selected.\n\nA single payable order goes straight to payment-method and receipt selection. Multiple payable orders retain the order-selection screen.\n\nStaff pickup requests show customer cash tender and change due, including cash portions of split payments, with the same information in bulk-payment confirmation. Staff still confirm collection and perform payment processing.\n\nUpdate the main POS, then use Update available on the tablet. No Android APK reinstall is required.\n"
 }
