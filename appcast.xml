@@ -3,22 +3,16 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+118</title>
-      <description>Windows POS 1.0.42+118
+      <title>Windows POS 1.0.42+119</title>
+      <description>Invoice printing displays customer name, phone number, item count, and due date for 10 seconds, then opens that customer’s pickup/order screen without sending another arrival request.
 
-- Customers must explicitly choose receipt required or not needed before sending a payment request. No default is selected; the POS rejects missing choices.
-- Pickup staff can review the receipt choice with the payment request. After staff confirms payment, requested receipts can be printed from the receipt dialog. Nothing prints before payment confirmation.
-- Payment request notices use larger single-line text. Receipt required is highlighted in red; amounts and receipt badges stay visible while long customer/order labels move within their space.
-- Phone entry has balanced extra space on both sides of the keypad area on larger screens.
-- Receipt choice and print status remain linked to payment records. Existing PWA and legacy front app remain supported.
+Order prices are visible only when Final Price is checked. Provisional balances are omitted from the local customer API, totals, and payment selection. Removed the FINAL placeholder.
 
-PWA users: update the main POS, then select Update available on the customer tablet. Reinstallation is not required.
+The existing PWA and Android Front Plus app remain supported. After updating the main POS, use the PWA update button when available. No Android reinstall is required; the unchanged APK is included in the installer.
 
-Includes the unchanged signed BIK Front Plus Android 1.0.0+1 APK for local POS download. Existing Android users do not need to reinstall for these POS-hosted screen changes. Standalone APK: https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B116/BIKFrontPlus-1.0.0-1.apk
-
-Square native card collection remains disabled pending merchant/developer account configuration. No new live card or physical-printer hardware validation is claimed.
+Local server settings now show one enlarged QR at a time when its button is pressed, preventing cameras from scanning a neighboring code. Copy links and connection options remain available.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B118/YorbaPOS-1.0.42.118-Setup.exe" sparkle:version="1.0.42.118" sparkle:os="windows" sparkle:dsaSignature="MD0CHF4ru66dUwucA+ncp/lIXSSW0Wlika2bOHOAd1sCHQCcNkxDjCEnU2pVMr4UYjRl4Yh7+mpLTFNuburH" length="117373000" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B119/YorbaPOS-1.0.42.119-Setup.exe" sparkle:version="1.0.42.119" sparkle:os="windows" sparkle:dsaSignature="MD0CHGOoeNzvkPfKYjmkiECu87keE1NvJGzm2Xc7RvoCHQCyoexyXc48h+jHTAfPUogyGunMrl3NZQWJn50L" length="117435286" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
