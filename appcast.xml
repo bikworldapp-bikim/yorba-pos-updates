@@ -3,20 +3,22 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+116</title>
-      <description>Windows POS 1.0.42+116
+      <title>Windows POS 1.0.42+118</title>
+      <description>Windows POS 1.0.42+118
 
-- Customer tablet cash and split-cash screens show large cash/change amounts, Exact amount, and cumulative +$100 / +$50 / +$20 / +$10 buttons.
-- Staff can select customer payment requests to prepare pickup order selection and payment method, then explicitly confirm Bulk Payment Processing. Selected requests are highlighted; completed payment requests disappear.
-- Receipt requests and print status remain linked to the payment records.
-- Includes BIK Front Plus Android 1.0.0+1, downloadable from the local POS Android installation QR/link. Existing PWA and legacy front app remain available.
-- Android customer screens use the POS-hosted PWA. Existing POS certificates remain usable. Android 9 or later is required.
+- Customers must explicitly choose receipt required or not needed before sending a payment request. No default is selected; the POS rejects missing choices.
+- Pickup staff can review the receipt choice with the payment request. After staff confirms payment, requested receipts can be printed from the receipt dialog. Nothing prints before payment confirmation.
+- Payment request notices use larger single-line text. Receipt required is highlighted in red; amounts and receipt badges stay visible while long customer/order labels move within their space.
+- Phone entry has balanced extra space on both sides of the keypad area on larger screens.
+- Receipt choice and print status remain linked to payment records. Existing PWA and legacy front app remain supported.
 
-Card Reader limitation: Square merchant/developer setup and a configured application ID are not yet available. This APK does not enable native Square card collection. Real reader transactions have not been tested. Cash/check/other/online staff workflows and customer screens remain available.
+PWA users: update the main POS, then select Update available on the customer tablet. Reinstallation is not required.
 
-The Android APK is signed and installation requires confirmation on the tablet. Existing customer data and settings are preserved.
+Includes the unchanged signed BIK Front Plus Android 1.0.0+1 APK for local POS download. Existing Android users do not need to reinstall for these POS-hosted screen changes. Standalone APK: https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B116/BIKFrontPlus-1.0.0-1.apk
+
+Square native card collection remains disabled pending merchant/developer account configuration. No new live card or physical-printer hardware validation is claimed.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B116/YorbaPOS-1.0.42.116-Setup.exe" sparkle:version="1.0.42.116" sparkle:os="windows" sparkle:dsaSignature="MDwCHAINj6m54OBYXB/kVGq8KB3H/jNhRVF25t48RWUCHAMI29sUP9SkMsjNorAVAYgRdd9dtGqTtGh75uA=" length="117420445" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B118/YorbaPOS-1.0.42.118-Setup.exe" sparkle:version="1.0.42.118" sparkle:os="windows" sparkle:dsaSignature="MD0CHF4ru66dUwucA+ncp/lIXSSW0Wlika2bOHOAd1sCHQCcNkxDjCEnU2pVMr4UYjRl4Yh7+mpLTFNuburH" length="117373000" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
