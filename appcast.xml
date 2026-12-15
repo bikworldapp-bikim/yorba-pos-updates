@@ -3,20 +3,20 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+105</title>
-      <description># Windows POS 1.0.42+105
+      <title>Windows POS 1.0.42+116</title>
+      <description>Windows POS 1.0.42+116
 
-- 로컬 서버 화면에서 USB 네트워크를 찾아 선택하고 PWA 기기 등록 QR과 복사 링크를 제공합니다.
-- 기존 태블릿 CA 인증서를 유지한 채 USB 주소용 서버 인증서를 갱신합니다.
-- 선택한 USB 어댑터를 기억하고 주소 변경·분리를 감지합니다. 연결이 끊기면 다른 주소로 전환하지 않습니다.
-- bikNote용 USB 사진 연결 QR은 기존 PIN과 프로토콜을 사용합니다. 사진 수신 스위치가 켜져 있어야 합니다.
-- USB 방화벽 허용은 해당 주소·인터페이스·포트에 한정하며 기존 Wi-Fi 허용 규칙을 유지합니다.
+- Customer tablet cash and split-cash screens show large cash/change amounts, Exact amount, and cumulative +$100 / +$50 / +$20 / +$10 buttons.
+- Staff can select customer payment requests to prepare pickup order selection and payment method, then explicitly confirm Bulk Payment Processing. Selected requests are highlighted; completed payment requests disappear.
+- Receipt requests and print status remain linked to the payment records.
+- Includes BIK Front Plus Android 1.0.0+1, downloadable from the local POS Android installation QR/link. Existing PWA and legacy front app remain available.
+- Android customer screens use the POS-hosted PWA. Existing POS certificates remain usable. Android 9 or later is required.
 
-사용: 데이터 USB 케이블 연결 → 태블릿 USB 테더링 켜기 → POS 로컬 서버의 USB 찾기 · 선택 → 선택한 연결 허용(Windows 승인) → 기기 등록 QR 스캔. 같은 POS의 기존 인증서는 다시 설치하지 않습니다. 주소가 바뀌면 새 주소에서 PWA를 다시 등록하고 홈 화면에 설치하세요.
+Card Reader limitation: Square merchant/developer setup and a configured application ID are not yet available. This APK does not enable native Square card collection. Real reader transactions have not been tested. Cash/check/other/online staff workflows and customer screens remain available.
 
-사진 업로드는 USB 사진 연결 QR을 bikNote의 POS 연결에서 스캔합니다. 태블릿의 USB 테더링 지원이 필요하며 실제 태블릿에서 Wi-Fi를 끈 상태의 업로드 검증은 별도로 필요합니다.
+The Android APK is signed and installation requires confirmation on the tablet. Existing customer data and settings are preserved.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B105/YorbaPOS-1.0.42.105-Setup.exe" sparkle:version="1.0.42.105" sparkle:os="windows" sparkle:dsaSignature="MDwCHE84vvOqfkB0cTKMl0q/Qibfq5ZjQ3WNS5pXcDYCHE4DBhEZJ7iynP/oHVGx0Qndkla8hDha5XCZKb8=" length="25960768" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B116/YorbaPOS-1.0.42.116-Setup.exe" sparkle:version="1.0.42.116" sparkle:os="windows" sparkle:dsaSignature="MDwCHAINj6m54OBYXB/kVGq8KB3H/jNhRVF25t48RWUCHAMI29sUP9SkMsjNorAVAYgRdd9dtGqTtGh75uA=" length="117420445" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
