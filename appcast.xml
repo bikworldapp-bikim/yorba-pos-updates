@@ -3,16 +3,14 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+120</title>
-      <description>Receipt choice is now on the payment-method screen for every method, including split payments. Neither option is preselected; customers must choose receipt needed or not needed before continuing. Changing the payment method starts with neither option selected.
+      <title>Windows POS 1.0.42+121</title>
+      <description>Customer phone lookup now shows four separate digit slots, an explicit LAST 4 digits instruction, and a phone-number example. New customer registration still uses the full 10-digit phone number.
 
-A single payable order goes straight to payment-method and receipt selection. Multiple payable orders retain the order-selection screen.
+Pickup payment requests show customer/order, payment amount, cash tender, change, and receipt choice on one line. Change remains highlighted in red.
 
-Staff pickup requests show customer cash tender and change due, including cash portions of split payments, with the same information in bulk-payment confirmation. Staff still confirm collection and perform payment processing.
-
-Update the main POS, then use Update available on the tablet. No Android APK reinstall is required.
+Includes the prior payment-method receipt choice with no default selection and direct payment entry for a single payable order. Update the main POS, then use Update available on the tablet. No Android APK reinstall is required.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B120/YorbaPOS-1.0.42.120-Setup.exe" sparkle:version="1.0.42.120" sparkle:os="windows" sparkle:dsaSignature="MD0CHE81Qazn0xGGFGvTS8yxyInC/djxplOpl3+qdgACHQCZq92hFmQGDq9T+R69Sjj365GgxPtUKeEhOB4U" length="117490128" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B121/YorbaPOS-1.0.42.121-Setup.exe" sparkle:version="1.0.42.121" sparkle:os="windows" sparkle:dsaSignature="MD0CHQC4Kh4qgbZ6MR3JiPviecelnWIhyCAaEzKmWkSaAhxE7fpekhjbq7dEFrXObTolTuhYfpT+Yb8AqB7i" length="117518295" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
