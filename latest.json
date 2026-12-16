@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+121",
+  "tag_name": "v1.0.42+122",
   "draft": false,
   "prerelease": false,
-  "body": "Customer phone lookup now shows four separate digit slots, an explicit LAST 4 digits instruction, and a phone-number example. New customer registration still uses the full 10-digit phone number.\n\nPickup payment requests show customer/order, payment amount, cash tender, change, and receipt choice on one line. Change remains highlighted in red.\n\nIncludes the prior payment-method receipt choice with no default selection and direct payment entry for a single payable order. Update the main POS, then use Update available on the tablet. No Android APK reinstall is required.\n"
+  "body": "Customer payment requests now follow staff bulk payment processing.\n\n- Staff can select a customer request and record card payments collected on a separate terminal without waiting for Square approval.\n- Receipt preferences, grouped and split payment records, and pickup status remain linked.\n- External card records are distinguished from verified Square transactions; in-progress Square attempts cannot be recorded as external payments.\n- Bulk payment errors remain visible until dismissed.\n\nSquare live card integration remains deferred. No Android APK update is required.\n"
 }
