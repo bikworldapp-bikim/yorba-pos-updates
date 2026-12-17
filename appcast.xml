@@ -3,18 +3,13 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+129</title>
-      <description>Windows POS 1.0.42+129
+      <title>Windows POS 1.0.42+130</title>
+      <description>Windows POS 1.0.42+130
 
-- 고객 태블릿은 결제방법과 영수증 선택을 직원에게 요청합니다. 고객용 카드 리더 실행 경로를 비활성화했습니다.
-- 픽업 화면 상단의 고객 결제 요청은 주문과 결제방법만 선택합니다. 고객이 제시한 현금은 직원 수납 칸에 자동 입력하지 않습니다.
-- 요청을 선택한 뒤 Bulk Payment Processing을 누르면 실제 수납과 물품 인도를 확인한 후 저장합니다. 외부 카드 단말기에서 승인 여부를 먼저 확인하세요.
-- 다른 PC의 주문 변경이 로컬에 동기화되면 픽업 화면의 잔액과 픽업일을 갱신합니다.
-- 결제할 주문이 있으면 Request Payment &amp; Pickup 버튼의 금색 테두리가 움직입니다.
-
-각 PC의 POS를 업데이트한 뒤 태블릿에서 고객 작업을 마치고 Update available을 눌러 주세요. 기존 거래 내역은 자동으로 정정되지 않습니다.
-</description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B129/YorbaPOS-1.0.42.129-Setup.exe" sparkle:version="1.0.42.129" sparkle:os="windows" sparkle:dsaSignature="MDwCHAMCCNWfeFRIKIkA9xtsWTQ+qAvQjfPjDqES8jcCHAnUSRrR3JOutGS7ApUIZ9t6zgoQUBiQJvjb6ZY=" length="118950484" type="application/octet-stream" />
+- 로컬 서버의 광고 관리에서 검색 화면, 대기 화면, 고객 확인 후 화면의 안내문 표시와 글자 크기를 각각 설정할 수 있습니다. 글자 크기는 12~60pt이며 기본값은 30pt입니다.
+- 대기 화면에서는 광고와 안내문을 번갈아 표시합니다. 고객 확인 후에는 광고 옆에 안내문을 표시하며 광고가 없으면 안내문만 표시합니다.
+- 대기 화면과 고객 확인 후 안내문은 기존 설정을 유지하기 위해 기본으로 꺼져 있습니다.</description>
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B130/YorbaPOS-1.0.42.130-Setup.exe" sparkle:version="1.0.42.130" sparkle:os="windows" sparkle:dsaSignature="MD0CHQCpf2QnYhedEChAbh3S3M0h+TJSjEnLVqn2QxuxAhxGyTTkvXMMpCCzQWpAHt04hwGWD+l//LTdibhu" length="118958642" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
