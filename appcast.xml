@@ -3,13 +3,12 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+133</title>
-      <description>Windows POS 1.0.42+133 · PWA v44
+      <title>Windows POS 1.0.42+134</title>
+      <description>Windows POS 1.0.42+134
 
-- 태블릿 상단의 PWA 버전을 누르면 현재 버전과 연결된 POS의 제공 버전을 비교하고 업데이트할 수 있습니다. 고객 응대가 끝난 뒤 업데이트하세요.
-- 로컬 서버의 등록 기기 목록에 각 기기가 보고한 버전과 마지막 통신 시각을 표시합니다. v43 이하에서는 버전 미확인으로 표시됩니다.
-- 안내문 편집에서 검색, 대기, 고객 확인 후 글자 크기를 90pt나 120pt 등 원하는 양의 정수로 지정할 수 있습니다.</description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B133/YorbaPOS-1.0.42.133-Setup.exe" sparkle:version="1.0.42.133" sparkle:os="windows" sparkle:dsaSignature="MD0CHF1E2WOCVVgfbf0JyH+8ECmGuXnXRbMWYhvW0QECHQDIR+UNfATJAZdZWbUSsS2E2dUnBpvFzyl4t87G" length="118966112" type="application/octet-stream" />
+- 리도 매장의 드롭오프와 픽업 화면에서 모바일로 업로드한 사진과 PC에 내려받은 동일한 사본을 한 장으로 표시합니다.
+- 클라우드 이미지를 열지 못하면 확인된 로컬 사본을 표시합니다. 기존 사진과 요바 매장의 로컬 전송 방식은 그대로 유지합니다.</description>
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B134/YorbaPOS-1.0.42.134-Setup.exe" sparkle:version="1.0.42.134" sparkle:os="windows" sparkle:dsaSignature="MDwCHFkhLH31dFPMalbB75Q709OlBHoGeanxJbqha3YCHB4XmOg+NUbzrK5Ys1jFumkRfwrq+D3+8mPMFYI=" length="119057807" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
