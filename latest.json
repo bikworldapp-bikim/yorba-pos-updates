@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+134",
+  "tag_name": "v1.0.42+135",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+134\n\n- 리도 매장의 드롭오프와 픽업 화면에서 모바일로 업로드한 사진과 PC에 내려받은 동일한 사본을 한 장으로 표시합니다.\n- 클라우드 이미지를 열지 못하면 확인된 로컬 사본을 표시합니다. 기존 사진과 요바 매장의 로컬 전송 방식은 그대로 유지합니다."
+  "body": "Windows POS 1.0.42+135 · Customer tablet v45\n\n- Pickup keeps the customer's receipt preference visible to staff and saves it with the payment.\n- Removed the dedicated receipt printing button, print queue alerts and post-payment popup from tablet requests. Staff can still print manually using the existing POS tools.\n"
 }
