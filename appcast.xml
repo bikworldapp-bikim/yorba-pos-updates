@@ -3,12 +3,13 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+134</title>
-      <description>Windows POS 1.0.42+134
+      <title>Windows POS 1.0.42+135</title>
+      <description>Windows POS 1.0.42+135 · Customer tablet v45
 
-- 리도 매장의 드롭오프와 픽업 화면에서 모바일로 업로드한 사진과 PC에 내려받은 동일한 사본을 한 장으로 표시합니다.
-- 클라우드 이미지를 열지 못하면 확인된 로컬 사본을 표시합니다. 기존 사진과 요바 매장의 로컬 전송 방식은 그대로 유지합니다.</description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B134/YorbaPOS-1.0.42.134-Setup.exe" sparkle:version="1.0.42.134" sparkle:os="windows" sparkle:dsaSignature="MDwCHFkhLH31dFPMalbB75Q709OlBHoGeanxJbqha3YCHB4XmOg+NUbzrK5Ys1jFumkRfwrq+D3+8mPMFYI=" length="119057807" type="application/octet-stream" />
+- Pickup keeps the customer's receipt preference visible to staff and saves it with the payment.
+- Removed the dedicated receipt printing button, print queue alerts and post-payment popup from tablet requests. Staff can still print manually using the existing POS tools.
+</description>
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B135/YorbaPOS-1.0.42.135-Setup.exe" sparkle:version="1.0.42.135" sparkle:os="windows" sparkle:dsaSignature="MDwCHBJy+PSHvtr2TJIDBS0xQrCpVqmDTpByJiyDr6wCHChPahka1oGSCA3YRmzj/Bijc3CdWnpgV7eRerc=" length="119065436" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
