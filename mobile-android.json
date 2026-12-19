@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.75",
-  "versionCode": 78,
+  "versionName": "1.0.76",
+  "versionCode": 79,
   "size": 151251868,
-  "sha256": "5dc355595f62657ce86ea9a1f344d0c6c48667b63d12520b4a670d7a408f3229",
-  "notes": "모바일 POS 1.0.75+78\n\n- 영수증 설정에서 Firebase 직접 전송 또는 로컬 POS를 통한 Firebase 동기화를 선택할 수 있습니다.\n- 로컬 전송은 Windows POS +139 이상에서 의류 사진 서버 주소와 PIN을 사용합니다. 기존 기본값은 Firebase 직접 전송입니다.\n- 리도 관리자 계정에서 모든 매장 메뉴와 일정 확인 기능을 사용할 수 있습니다. 일반 직원의 기존 권한은 유지합니다.",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.75%2B78/YorbaMobile-1.0.75-78.apk"
+  "sha256": "c5c7b4aa960c0386dada3aedefe688410a918e02a9f543f72a77b6e3c1684a9e",
+  "notes": "모바일 POS 1.0.76+79\n\n- 배치 영수증 촬영 직후 첫 터치로 바코드 스캔 화면을 열 수 있도록 카메라 전환을 수정했습니다.\n- 리뷰 화면에서 카드 정산 차액을 확인하고 추가 확인 없이 미전송 영수증을 업로드할 수 있습니다.\n- 업로드 결과는 Done을 누를 때까지 표시됩니다.",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.76%2B79/YorbaMobile-1.0.76-79.apk"
 }
