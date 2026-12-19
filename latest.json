@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+137",
+  "tag_name": "v1.0.42+138",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+137\n\n- Customer tablet (PWA v46) now shows notices, promotions and search results on the left and the keypad on the right on wide screens.\n- Removed the example phone number. The four boxes still prompt customers for the last four digits.\n- The keypad fits the available height with space below the bottom row. Long notices scale down to fit the search screen."
+  "body": "Windows POS 1.0.42+138\n\n- Main POS and customer tablet share a store-specific customer search index. Customer changes update the index.\n- Pickup history starts with the past year and includes older unpaid or uncollected orders. Staff can expand the date range.\n- Order photos use indexed lookups. Shared photo sync checks new or changed files and retries pending transfers.\n- Customer tablet PWA v47 refreshes the latest order photos when they change and adjusts keypad spacing on shorter screens.\n"
 }
