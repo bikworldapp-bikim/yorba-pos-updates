@@ -3,13 +3,15 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+137</title>
-      <description>Windows POS 1.0.42+137
+      <title>Windows POS 1.0.42+138</title>
+      <description>Windows POS 1.0.42+138
 
-- Customer tablet (PWA v46) now shows notices, promotions and search results on the left and the keypad on the right on wide screens.
-- Removed the example phone number. The four boxes still prompt customers for the last four digits.
-- The keypad fits the available height with space below the bottom row. Long notices scale down to fit the search screen.</description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B137/YorbaPOS-1.0.42.137-Setup.exe" sparkle:version="1.0.42.137" sparkle:os="windows" sparkle:dsaSignature="MDwCHA7OvNeT53zDdPvn/t2OJqVVE9xMsZQHb+BYFcECHAezcNrMVNnxy7eA3+rxgLX9wEE04d7bhZiIW6Y=" length="118928955" type="application/octet-stream" />
+- Main POS and customer tablet share a store-specific customer search index. Customer changes update the index.
+- Pickup history starts with the past year and includes older unpaid or uncollected orders. Staff can expand the date range.
+- Order photos use indexed lookups. Shared photo sync checks new or changed files and retries pending transfers.
+- Customer tablet PWA v47 refreshes the latest order photos when they change and adjusts keypad spacing on shorter screens.
+</description>
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B138/YorbaPOS-1.0.42.138-Setup.exe" sparkle:version="1.0.42.138" sparkle:os="windows" sparkle:dsaSignature="MDwCHD7NOWjT6sQTKHLtjHwyXNZkb4NWYhvF1Jlo4qACHAE865F0XaLTd6LYyz8GXYgLWomohG+4btCxm/c=" length="119009349" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
