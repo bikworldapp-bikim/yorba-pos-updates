@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+136",
+  "tag_name": "v1.0.42+137",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+136\n\n- The customer tablet link and QR code now follow the active store Wi-Fi address when Ethernet disconnects. A selected USB tethering connection stays on USB.\n- Store Hours Analysis adds sales charts by weekday, half hour, month and week of the month.\n"
+  "body": "Windows POS 1.0.42+137\n\n- Customer tablet (PWA v46) now shows notices, promotions and search results on the left and the keypad on the right on wide screens.\n- Removed the example phone number. The four boxes still prompt customers for the last four digits.\n- The keypad fits the available height with space below the bottom row. Long notices scale down to fit the search screen."
 }
