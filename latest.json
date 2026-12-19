@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+139",
+  "tag_name": "v1.0.42+140",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+139\n\n- Accept receipt and card batch uploads from bikNote using the existing local photo server address and PIN.\n- Store verified receipts on this PC and retry Firebase sync when the connection returns.\n- Install this POS update before selecting Local POS in bikNote Receipt Settings. Direct Firebase uploads remain available.\n"
+  "body": "Windows POS 1.0.42+140\n\n- Includes customer tablet PWA v48.\n- Show larger customer names without phone numbers in search results. Highlight names and payment buttons.\n- Enlarge the clear and backspace keys. Tap the welcome notice or ad to go straight to orders."
 }
