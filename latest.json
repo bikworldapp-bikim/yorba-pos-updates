@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+141",
+  "tag_name": "v1.0.42+142",
   "draft": false,
   "prerelease": false,
-  "body": "Windows POS 1.0.42+141\n\n- Group To Store orders by past due, due today, past expected date and expected today. Show counts and give due dates priority.\n- Preview order texts before sending and block verified landlines. Hide zero credit balances.\n- Simplify drop-off printing. Hold a print option to select it alone. Hold the store copy button for both copies. Hide garment tags at Lido.\n- Skip the save prompt for untouched new orders and make the save dialog easier to read.\n- Enter cash directly on the pickup screen and see change or shortage immediately.\n- Include customer tablet PWA v49 with payment and pickup feedback and final prices on confirmed order displays.\n"
+  "body": "Windows POS 1.0.42+142\n\n- Select a drop-off garment and press B for Base, P for Press Only, W for Wash Only, or A for Alteration Only. The service picker shows the same shortcuts.\n- Display Laundry Only as Wash Only without rewriting existing orders or changing prices.\n- Highlight special services in bold on store and customer invoices. Wash Only uses three stars. Press Only and Alteration Only use a solid block.\n"
 }
