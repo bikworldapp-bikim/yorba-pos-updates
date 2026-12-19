@@ -3,17 +3,13 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+147</title>
-      <description>Windows POS 1.0.42+147 · 고객용 PWA v51
+      <title>Windows POS 1.0.42+148</title>
+      <description>Windows POS 1.0.42+148
 
-- 고객용 태블릿에서 픽업 날짜와 시간을 따로 선택합니다. 날짜를 바꿔도 선택한 시간은 유지됩니다.
-- 오전 6시부터 오후 6시 정각까지 위쪽 줄에서 시, 아래쪽 줄에서 분을 선택합니다. 5분 간격 버튼과 1분씩 더하기·빼기를 사용할 수 있습니다.
-- 고객이 요청한 시간은 직원이 POS에서 확인한 뒤 저장합니다.
-- 가격이 확정되고 잔액이 남은 주문이 있을 때만 결제 요청 버튼을 표시합니다.
-
-매장 메인 POS를 업데이트한 뒤 고객용 태블릿의 버전 버튼에서 PWA v51을 확인해 주세요.
+- 드롭오프 화면의 고객 요청 일시(Requested)에서 연도를 생략합니다. 예를 들어 12-26-2026, 09:30은 12-26, 09:30으로 표시됩니다.
+- 저장된 주문 날짜와 듀데이(Due) 표시는 그대로 유지됩니다. 고객용 PWA는 v51을 계속 사용합니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B147/YorbaPOS-1.0.42.147-Setup.exe" sparkle:version="1.0.42.147" sparkle:os="windows" sparkle:dsaSignature="MDwCHGMJqeImLnIgCf+GXUOwECDTmlU6xbcuqB97CQkCHHPg9/bGQIKdGzwUQsJ5Sq1XfC9P+tte1duNZPM=" length="118996080" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B148/YorbaPOS-1.0.42.148-Setup.exe" sparkle:version="1.0.42.148" sparkle:os="windows" sparkle:dsaSignature="MD0CHQC5uySY73Qr7REUiCCpXkm3nTUO0z4uUmPBOVVeAhxAsCnvRXFXBO57ty+9ALR3499KK5Y0aKswgtF4" length="119031985" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
