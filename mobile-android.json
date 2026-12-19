@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.74",
-  "versionCode": 76,
-  "size": 151137176,
-  "sha256": "9c50f2c1b4dc60d23d05741f2cd8c49d11714004df37aeeda5a44b83499d237d",
-  "notes": "모바일 POS 1.0.74+76\n\n- 고객 할인율, 시작/종료일, 최소 주문금액 조건을 PC와 동일하게 적용합니다.\n- Set discount 기본값: 10%, 6개월, $30. 기간은 3~12개월이며 할인율과 최소금액을 수정할 수 있습니다.\n- 조건 체크를 해제하면 주문금액과 기간에 관계없이 기본 할인율을 적용합니다.\n- Discount 1 오른쪽 체크를 해제하면 해당 주문의 Discount 1만 제외합니다. Discount 2는 유지합니다.\n- 기존 주문은 저장된 할인율, 최소금액 조건, 할인 제외 상태를 유지하며 레거시 주문은 기본 적용합니다.\n- 고객 할인 변경은 저장 버튼을 누를 때 이력과 함께 기록합니다. 미저장 변경 확인 및 다른 기기 수정 충돌 검사를 추가했습니다.\n- 기존 영수증 재촬영 Retry/시간 제한 수정은 유지합니다.\n",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.74%2B76/YorbaMobile-1.0.74-76.apk"
+  "versionName": "1.0.75",
+  "versionCode": 78,
+  "size": 151251868,
+  "sha256": "5dc355595f62657ce86ea9a1f344d0c6c48667b63d12520b4a670d7a408f3229",
+  "notes": "모바일 POS 1.0.75+78\n\n- 영수증 설정에서 Firebase 직접 전송 또는 로컬 POS를 통한 Firebase 동기화를 선택할 수 있습니다.\n- 로컬 전송은 Windows POS +139 이상에서 의류 사진 서버 주소와 PIN을 사용합니다. 기존 기본값은 Firebase 직접 전송입니다.\n- 리도 관리자 계정에서 모든 매장 메뉴와 일정 확인 기능을 사용할 수 있습니다. 일반 직원의 기존 권한은 유지합니다.",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.75%2B78/YorbaMobile-1.0.75-78.apk"
 }
