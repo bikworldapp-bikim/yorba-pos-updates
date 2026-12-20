@@ -3,14 +3,14 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+152</title>
-      <description>Windows POS 1.0.42+152 · 고객용 PWA v52
+      <title>Windows POS 1.0.42+153</title>
+      <description>Windows POS 1.0.42+153 · 고객용 PWA v52
 
-- 픽업 목록에서 Firebase 전송 대기 중인 로컬 영수증 사진과 금액을 확인할 수 있습니다. 동기화된 영수증은 중복 합산하지 않습니다.
-- Windows POS가 영수증 사진과 필수 정보를 함께 전송하도록 수정해 Firebase Storage 업로드 권한 오류를 해결했습니다.
-- 로컬 영수증을 받은 매장 POS에서 업데이트 후 온라인으로 로그인하면 대기 파일을 자동으로 다시 전송합니다. Receipt batches에서 새로고침해 진행 상태를 확인하세요. 대기 파일은 삭제하지 마세요.
+- 기존 로컬 영수증도 픽업일 기준으로 매장/연도/월/일/주문번호 폴더에 자동 정리합니다. 선결제도 같은 기준을 사용하며 카드 배치는 영업일별로 보관합니다.
+- 픽업일이 확인되지 않은 주문은 기존 위치에 두고 주문 백업이 갱신되면 다시 확인합니다.
+- 이동 전후 사진과 영수증 기록을 검증합니다. 경로 충돌이나 파일 오류가 있으면 원본을 유지합니다. 폴더 정리는 Firebase 자료를 변경하지 않습니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B152/YorbaPOS-1.0.42.152-Setup.exe" sparkle:version="1.0.42.152" sparkle:os="windows" sparkle:dsaSignature="MD0CHQCrjrlqdTRdX1ON8O5hI7M+oN3svm9lOMbm7uXrAhw1ti9jJnvy226La44OYzuZa0wtFmfpHrG9tnCa" length="119040898" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B153/YorbaPOS-1.0.42.153-Setup.exe" sparkle:version="1.0.42.153" sparkle:os="windows" sparkle:dsaSignature="MD0CHQCJYWJMzFmj+BuEfh7EwvlAVNsowhcJ+NrtIE8wAhwn9FjZITk81EMJFvchrxWK1Q+rwfmYU2xyKTed" length="119161768" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
