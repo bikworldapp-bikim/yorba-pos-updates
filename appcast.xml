@@ -3,18 +3,15 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+149</title>
-      <description>Windows POS 1.0.42+149 · 고객용 PWA v52
+      <title>Windows POS 1.0.42+150</title>
+      <description>Windows POS 1.0.42+150 · 고객용 PWA v52
 
-- 픽업 화면의 일괄 결제 버튼을 크게 키우고 진한 녹색으로 표시합니다.
-- 현금 수령액 입력은 거스름돈과 부족액 계산에만 사용합니다. 금액을 입력하지 않아도 일괄 결제가 가능하며, 부족액이 표시돼도 선택한 주문 잔액 전체가 결제 처리됩니다. 실제 수령액을 확인한 뒤 결제해 주세요.
-- 주황색 모니터 버튼을 누르면 선택한 주문번호를 모두 표시합니다. 주문번호는 116 823처럼 세 자리씩 구분합니다.
-- 고객이 Pay로 영수증 여부를 답하지 않았다면 고객 화면에서 영수증이 필요한지 묻습니다. 픽업 화면에 주문번호와 함께 필요, 불필요 또는 30초 후 미응답을 표시합니다.
-- 영수증 응답만으로 결제, 픽업 또는 인쇄가 실행되지 않습니다.
-
-매장 POS 업데이트 후 고객용 태블릿의 버전 버튼에서 PWA v52를 확인해 주세요.
+- 모든 결제수단에서 접수 시 받은 선금과 픽업 결제를 구분합니다.
+- 모바일에서 픽업 후 촬영한 영수증을 기존 주문번호와 결제 기록에 연결합니다. 기존 기록에서 결제일과 픽업일이 같으면 픽업 결제로 표시합니다.
+- 결제일별 카드 증빙과 픽업일별 사진 확인을 구분합니다. 여러 결제일에 걸친 증빙은 배치 자동 연결에서 제외합니다.
+- 현금은 받은 금액과 날짜를 인보이스에 적고 촬영하세요. 지폐 사진은 필요 없습니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B149/YorbaPOS-1.0.42.149-Setup.exe" sparkle:version="1.0.42.149" sparkle:os="windows" sparkle:dsaSignature="MD0CHQCw4luTdR/A2MzRBWYqNvtuEgPiCaAbXv6UzvYUAhx9+2YVECW7vvo3ZntvR4QqHAvfz6CWQNwZt9TM" length="119033441" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B150/YorbaPOS-1.0.42.150-Setup.exe" sparkle:version="1.0.42.150" sparkle:os="windows" sparkle:dsaSignature="MD0CHQCeMhHyDCtAUlgwJ8npF4TsnmbZzlvQC1b7bemvAhwJOS6gHw9025p+Hj/LTSLFM3i887Kfd85/VYOT" length="119047264" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
