@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.77",
-  "versionCode": 80,
-  "size": 151334012,
-  "sha256": "4c937e203ecfd52573eb502b02770c4b082459e9a39c8d53bee838f8fe5c8a43",
-  "notes": "모바일 영수증 업데이트 1.0.77+80\n- 픽업 후 주문번호를 스캔하면 업데이트 전 주문을 포함해 결제수단별 금액과 결제일시를 표시합니다.\n- 선결제와 픽업 결제를 구분합니다. 이전 주문은 결제일이 픽업일보다 앞서면 선결제, 같은 날이면 픽업 결제로 표시합니다.\n- 모든 결제수단에 사진이 필요합니다. 현금은 인보이스에 받은 금액과 날짜를 적고 촬영하세요. 지폐는 촬영하지 마세요.\n- 매장 POS로 영수증을 전송하는 경우 Windows POS +150 이상으로 먼저 업데이트하세요.\n",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.77%2B80/YorbaMobile-1.0.77-80.apk"
+  "versionName": "1.0.78",
+  "versionCode": 81,
+  "size": 151514236,
+  "sha256": "29499db23297cecb4982a63d08b691a86ac0c0d37e5de579a065544cb9ee433f",
+  "notes": "모바일 POS 1.0.78+81\n- 리도 일반 직원도 보관 기능을 사용할 수 있습니다. 리도 보관 화면에서 주문번호로 드롭오프를 열 수 있는 사람은 관리자입니다.\n- 보관 설정에서 사진과 별도로 동영상 추가 버튼을 켜거나 끌 수 있습니다.\n- 보관 처리와 배송 주문 동기화를 메인 POS에 맞추고 취소 주문 제외 및 예정일별 목록 구분을 적용했습니다.\n- 보관 사진 업로드 실패 시 자동 재시도하고 누락된 사진 색인을 복구합니다.\n- 보관 안내 문구를 POS와 통일하고 검증된 유선전화 번호로 문자 발송을 차단합니다.\n- SMS Queue에서 대기와 실패 기록을 분리했습니다.",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.78%2B81/YorbaMobile-1.0.78-81.apk"
 }
