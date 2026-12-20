@@ -3,14 +3,14 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+153</title>
-      <description>Windows POS 1.0.42+153 · 고객용 PWA v52
-
-- 기존 로컬 영수증도 픽업일 기준으로 매장/연도/월/일/주문번호 폴더에 자동 정리합니다. 선결제도 같은 기준을 사용하며 카드 배치는 영업일별로 보관합니다.
-- 픽업일이 확인되지 않은 주문은 기존 위치에 두고 주문 백업이 갱신되면 다시 확인합니다.
-- 이동 전후 사진과 영수증 기록을 검증합니다. 경로 충돌이나 파일 오류가 있으면 원본을 유지합니다. 폴더 정리는 Firebase 자료를 변경하지 않습니다.
+      <title>Windows POS 1.0.42+154</title>
+      <description>Windows POS 1.0.42+154
+- 요바와 리도 고객 페이지 광고를 HTML 편집기로 작성할 수 있습니다.
+- 이미지 붙여넣기와 모바일 화면 미리보기를 지원합니다.
+- 광고 목록의 미리보기와 붙여넣기 색상 표시를 개선했습니다.
+- 고객용 주문 조회 웹페이지 주소를 POS에서 확인하고 복사할 수 있습니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B153/YorbaPOS-1.0.42.153-Setup.exe" sparkle:version="1.0.42.153" sparkle:os="windows" sparkle:dsaSignature="MD0CHQCJYWJMzFmj+BuEfh7EwvlAVNsowhcJ+NrtIE8wAhwn9FjZITk81EMJFvchrxWK1Q+rwfmYU2xyKTed" length="119161768" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B154/YorbaPOS-1.0.42.154-Setup.exe" sparkle:version="1.0.42.154" sparkle:os="windows" sparkle:dsaSignature="MD0CHCxawgLZ5qe0XD82uhzbHe6yj05vavMjlVeK0EICHQCenUSW7PhltpVIelW6kKP+HE5xaROKrgeOBcpC" length="119025807" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
