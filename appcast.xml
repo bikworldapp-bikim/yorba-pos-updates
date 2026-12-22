@@ -3,14 +3,16 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+154</title>
-      <description>Windows POS 1.0.42+154
-- 요바와 리도 고객 페이지 광고를 HTML 편집기로 작성할 수 있습니다.
-- 이미지 붙여넣기와 모바일 화면 미리보기를 지원합니다.
-- 광고 목록의 미리보기와 붙여넣기 색상 표시를 개선했습니다.
-- 고객용 주문 조회 웹페이지 주소를 POS에서 확인하고 복사할 수 있습니다.
+      <title>Windows POS 1.0.42+162</title>
+      <description>일반 주문과 일부 설정을 로컬에 먼저 저장하고 Firebase로 동기화합니다. 연결 복구 후 보류 작업을 재시도합니다.
+
+로컬 서버 설정에 매장별 주문번호 발급 메인 PC 스위치를 추가했습니다. 기본값은 꺼짐이며, Firebase 장애 중에는 지정한 PC만 로컬 다음 번호를 발급합니다. 다른 PC에서는 발급을 중지합니다.
+
+두 PC의 동시 주문 편집 시 나중에 연 PC는 읽기 전용으로 표시됩니다. 두 PC 모두 최신 버전이어야 이 보호가 적용됩니다.
+
+일부 배송·설정 기능은 여전히 Firebase를 우선 사용합니다. 오래된 Firebase 주문 자동 삭제는 비활성화 상태입니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B154/YorbaPOS-1.0.42.154-Setup.exe" sparkle:version="1.0.42.154" sparkle:os="windows" sparkle:dsaSignature="MD0CHCxawgLZ5qe0XD82uhzbHe6yj05vavMjlVeK0EICHQCenUSW7PhltpVIelW6kKP+HE5xaROKrgeOBcpC" length="119025807" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B162/YorbaPOS-1.0.42.162-Setup.exe" sparkle:version="1.0.42.162" sparkle:os="windows" sparkle:dsaSignature="MDwCHDtCqj+OHVJp5/6TVrD+FFDQ2HkwNLzBIeIGQpgCHFou10UGTCwFbobi48g4UCI/DDEtS+/qKzRuSvU=" length="119167817" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
