@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.78",
-  "versionCode": 81,
-  "size": 151514236,
-  "sha256": "29499db23297cecb4982a63d08b691a86ac0c0d37e5de579a065544cb9ee433f",
-  "notes": "모바일 POS 1.0.78+81\n- 리도 일반 직원도 보관 기능을 사용할 수 있습니다. 리도 보관 화면에서 주문번호로 드롭오프를 열 수 있는 사람은 관리자입니다.\n- 보관 설정에서 사진과 별도로 동영상 추가 버튼을 켜거나 끌 수 있습니다.\n- 보관 처리와 배송 주문 동기화를 메인 POS에 맞추고 취소 주문 제외 및 예정일별 목록 구분을 적용했습니다.\n- 보관 사진 업로드 실패 시 자동 재시도하고 누락된 사진 색인을 복구합니다.\n- 보관 안내 문구를 POS와 통일하고 검증된 유선전화 번호로 문자 발송을 차단합니다.\n- SMS Queue에서 대기와 실패 기록을 분리했습니다.",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.78%2B81/YorbaMobile-1.0.78-81.apk"
+  "versionName": "1.0.79",
+  "versionCode": 82,
+  "size": 151547004,
+  "sha256": "f188822a2f0f9a21fed4ff578f33dc2bc397f4fadafcf87d8b012e98ded0afbc",
+  "notes": "모바일 POS 1.0.79+82\n- 영수증 배치 목록과 촬영 직후 화면에서 같은 배치의 사진을 열고 삭제한 뒤 다시 촬영할 수 있습니다.\n- 업로드된 잘못된 배치 사진은 해당 배치 기록에서도 숨기고 새 사진을 추가할 수 있습니다.\n- 같은 매장과 날짜에 새 배치를 중복 생성하지 않도록 확인합니다.\n- 연결된 영수증이 없는 중복 배치만 목록에서 제거하며, 자료는 복구를 위해 보존합니다.\n",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.79%2B82/YorbaMobile-1.0.79-82.apk"
 }
