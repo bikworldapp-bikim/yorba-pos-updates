@@ -3,14 +3,15 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+166</title>
-      <description># Windows POS 1.0.42+166
+      <title>Windows POS 1.0.42+167</title>
+      <description># Windows POS 1.0.42+167
 
-- 매장용 인보이스의 픽업 서명선을 용지 너비에 맞춰 한 줄로 인쇄합니다.
-- `[Store Copy]` 표시를 서명란 아래, 인보이스의 마지막으로 옮겼습니다.
-- 주문번호 옆 A·P·W 표시를 주문번호와 같은 크기로 인쇄합니다.
+- 관리자 도구에서 매장별 작업 요일과 픽업 가능 요일을 설정할 수 있습니다.
+- 토요일 접수 시 다음 토요일 예정 규칙을 켜고 끌 수 있습니다.
+- 기본 듀데이 시간을 설정할 수 있습니다. 새 주문, 고객용 태블릿, 보관 목록, 인보이스 시간 강조에 적용됩니다.
+- 기존 주문의 듀데이는 변경하지 않습니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B166/YorbaPOS-1.0.42.166-Setup.exe" sparkle:version="1.0.42.166" sparkle:os="windows" sparkle:dsaSignature="MD0CHQC6cNLsIGUd8mgQZFoHgJ7BT8kMYJrWFjKTM99LAhxnYTFuA7joScuM41wbJblg/XS2K4jATLHgWVyQ" length="119148457" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B167/YorbaPOS-1.0.42.167-Setup.exe" sparkle:version="1.0.42.167" sparkle:os="windows" sparkle:dsaSignature="MDwCHE8KThoDFQb4WAOnD6Mm7/wn57/gjgj9rLUxWAwCHAVRGyN+NEyxmCJhkLiZTqyAAEQRW4qEEZ9PkoU=" length="119280371" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
