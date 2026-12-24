@@ -3,15 +3,14 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+167</title>
-      <description># Windows POS 1.0.42+167
+      <title>Windows POS 1.0.42+168</title>
+      <description># Windows POS 1.0.42+168
 
-- 관리자 도구에서 매장별 작업 요일과 픽업 가능 요일을 설정할 수 있습니다.
-- 토요일 접수 시 다음 토요일 예정 규칙을 켜고 끌 수 있습니다.
-- 기본 듀데이 시간을 설정할 수 있습니다. 새 주문, 고객용 태블릿, 보관 목록, 인보이스 시간 강조에 적용됩니다.
-- 기존 주문의 듀데이는 변경하지 않습니다.
+- 고객용 태블릿에서 보관 위치를 듀데이트 오른쪽에 표시합니다.
+- 결제 잔액을 강조하고 `Request Payment` 버튼을 같은 줄에 배치합니다.
+- 고객이 선택한 새 드롭오프 날짜를 POS 픽업 화면에 보여주고, 새 주문의 듀데이트로 전달합니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B167/YorbaPOS-1.0.42.167-Setup.exe" sparkle:version="1.0.42.167" sparkle:os="windows" sparkle:dsaSignature="MDwCHE8KThoDFQb4WAOnD6Mm7/wn57/gjgj9rLUxWAwCHAVRGyN+NEyxmCJhkLiZTqyAAEQRW4qEEZ9PkoU=" length="119280371" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B168/YorbaPOS-1.0.42.168-Setup.exe" sparkle:version="1.0.42.168" sparkle:os="windows" sparkle:dsaSignature="MD0CHQCfYA3MYh+hirIzVQjFh7OLfENSKhuNIxuGAeBzAhxUXRLUpUAmdtH/PQYu/b3mLAZCY9H3+dPRmSMH" length="119207518" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
