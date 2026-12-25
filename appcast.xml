@@ -3,15 +3,14 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+178</title>
-      <description># Windows POS 1.0.42+178
+      <title>Windows POS 1.0.42+179</title>
+      <description># Windows POS 1.0.42+179
 
-- 고객 목록의 문자 편집에서 고객 웹페이지 링크와 `Reply STOP to opt out.` 안내를 각각 선택할 수 있습니다.
-- 고객 목록의 선택 상태를 저장하고 발송 확인창에 실제 문자와 링크 추가 여부를 표시합니다.
-- Bulk SMS 템플릿 등록 시 두 체크 상태도 함께 저장하며, 선택하면 해당 상태를 불러옵니다.
-- 기존 고객 목록은 두 옵션이 켜진 상태를 유지합니다. 이전 Bulk SMS 템플릿은 두 옵션이 꺼진 상태를 유지합니다.
+- 직원이 직접 문자를 보내는 고객 목록, Bulk SMS, 고객 상세, 고객 대화, 드롭오프 주문 문자, 보관 수동 안내에서 즉시 발송 또는 예약 대기열 추가를 선택할 수 있습니다.
+- 각 화면은 이전 발송 방식이 기본으로 선택됩니다. 자동 안내 문자의 일정은 그대로 유지됩니다.
+- 선택한 방식에 맞게 발송 버튼과 결과 안내를 표시합니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B178/YorbaPOS-1.0.42.178-Setup.exe" sparkle:version="1.0.42.178" sparkle:os="windows" sparkle:dsaSignature="MDwCHF0JBAUBdq3J61IJdaAGzJEnFtK0VCakKC4LdicCHBQmU0PqhGKZ7K7yYVb5usEho/yOYHwXN+BZf+I=" length="119248567" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B179/YorbaPOS-1.0.42.179-Setup.exe" sparkle:version="1.0.42.179" sparkle:os="windows" sparkle:dsaSignature="MDwCHH9gT1gQWjrqg1so+eQeox2gfav9nOicd43KsP4CHCU3El8rdzD/JsqiFzDzYh9C8ZOjz6n7lX6i3H8=" length="119217764" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
