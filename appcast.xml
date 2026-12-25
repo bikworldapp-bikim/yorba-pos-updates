@@ -3,13 +3,13 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+184</title>
-      <description># Windows POS 1.0.42+184
+      <title>Windows POS 1.0.42+185</title>
+      <description># Windows POS 1.0.42+185
 
-- 광고 발송 목록에 고객을 추가하는 버튼을 메인 홈 화면과 고객 삭제 경고창에서 제거했습니다.
-- 고객 관리 화면의 선택 고객 추가 기능은 유지합니다.
+- 고객 관리 검색 결과의 마지막 방문일 옆에 오늘까지 지난 날짜 수를 표시합니다.
+- 마지막 방문 기록이 없거나 미래 날짜인 경우에는 대시로 표시합니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B184/YorbaPOS-1.0.42.184-Setup.exe" sparkle:version="1.0.42.184" sparkle:os="windows" sparkle:dsaSignature="MD4CHQC9ra7OGK+vjDl6LhEHObcYxqIU6X8R5m87BpVZAh0AwX8NrMYCGCRyOE/ZVo4bolwFk/1NQEYdRr4s6Q==" length="119534887" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B185/YorbaPOS-1.0.42.185-Setup.exe" sparkle:version="1.0.42.185" sparkle:os="windows" sparkle:dsaSignature="MD0CHQC8IilnPE/OTj/w1CaXOU5f/HyU7IEGlw6UXwilAhw3raeohPi/l33u+Wimb18CpBGVpXWM1Ah2oNlZ" length="119474065" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
