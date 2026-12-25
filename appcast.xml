@@ -3,14 +3,16 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+169</title>
-      <description># Windows POS 1.0.42+169
+      <title>Windows POS 1.0.42+170</title>
+      <description># Windows POS 1.0.42+170
 
-- 직원이 삭제한 주문을 다른 PC의 로컬 주문 목록에서도 제거합니다. Firebase에서 보관 기간에 따라 사라진 주문은 직원 삭제와 구분하여 로컬 이력을 유지합니다.
-- 이미 삭제된 요바 주문 068 587의 삭제 기록을 동기화해 목록에 다시 나타나지 않게 합니다.
-- 보이드 주문은 기록을 유지하면서 보관, 픽업, 고객용 조회와 매출 집계에서 제외합니다.
+- 관리자 작업일·픽업일 설정 화면에서 요바·리도 매장의 지정 휴일을 날짜 선택으로 바로 추가하고 삭제할 수 있습니다.
+- 기존 Firebase `Setting/Holidays` 문서를 사용하며, 등록 후 이 PC의 로컬 설정과 고객용 태블릿 달력에도 반영합니다.
+- 기본 공휴일은 자동 적용하고 기존 주문의 듀데이는 변경하지 않습니다.
+- 고객용 태블릿에서 픽업 요청과 드롭오프 요청이 합쳐져도 메인 화면에 고객이 선택한 드롭오프 날짜와 시간을 별도 줄로 표시합니다.
+- Firebase 연결이 끊긴 경우에도 이 PC에 저장된 매장 휴일 설정을 달력에 사용합니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B169/YorbaPOS-1.0.42.169-Setup.exe" sparkle:version="1.0.42.169" sparkle:os="windows" sparkle:dsaSignature="MDwCHFVckq6BtVgZPDV7sSPQ5KMIZPM7Ta/jg+Ux7g8CHFm4HtTb+z5xeUv+ZaTL+Hbw9vFM9mlLkPxLhWg=" length="119279028" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B170/YorbaPOS-1.0.42.170-Setup.exe" sparkle:version="1.0.42.170" sparkle:os="windows" sparkle:dsaSignature="MDwCHHjsLHLItp7SZApfABhCJBpkQQVuqnqzQI4S5pcCHFp8BeQd42yKgJzTatr+h1i2PDwZzMIwr5Zi9P8=" length="119168736" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
