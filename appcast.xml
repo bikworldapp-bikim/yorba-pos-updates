@@ -3,14 +3,15 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+174</title>
-      <description># Windows POS 1.0.42+174
+      <title>Windows POS 1.0.42+175</title>
+      <description># Windows POS 1.0.42+175
 
-- 관리자 작업일·픽업일 설정에서 특정 날짜의 Garment care와 픽업 가능 여부를 각각 임시로 지정할 수 있습니다.
-- 임시 설정은 새 주문의 듀데이 계산과 태블릿 픽업 가능 날짜에 반영됩니다. 매장 휴일은 계속 우선 적용됩니다.
-- 요바·리도 고객 웹페이지에 매장별 작업 요일, 픽업 요일, 임시 변경일, 예정된 휴일이 표시됩니다. 특별 영업시간은 기존 매장 공지에서 안내합니다.
+- 고객 관리 검색 결과와 개별 고객 화면에서 고객을 매장별 광고 대상 목록에 추가할 수 있습니다.
+- 목록에서 고객을 선택해 제거하거나, 목록을 비우거나 삭제할 수 있습니다. 고객 정보와 주문은 유지됩니다.
+- 광고 문자 발송 전 문구와 대상 인원을 확인합니다. 광고 문자 동의가 기록된 고객에게만 예약 발송합니다.
+- 메시지 관리의 예약 및 발송 목록에서 광고 문자를 구분해 표시합니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B174/YorbaPOS-1.0.42.174-Setup.exe" sparkle:version="1.0.42.174" sparkle:os="windows" sparkle:dsaSignature="MD4CHQCvvTcwEPjjAxNQ3A6LWvtNViKzDGeS+GpjkKXtAh0Avb7FVJ9gUDXjZvcVG1lgryVqdNNE3TS0cg5Z5g==" length="119242764" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B175/YorbaPOS-1.0.42.175-Setup.exe" sparkle:version="1.0.42.175" sparkle:os="windows" sparkle:dsaSignature="MDwCHH+SAEjZAJU7DtN2BPotwiMgx2bMYoz2bMxaJmECHBisakLweZtTn8Cwu6ia63fTD3TyQNKPVSAJOHk=" length="119234123" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
