@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.82",
-  "versionCode": 85,
+  "versionName": "1.0.83",
+  "versionCode": 86,
   "size": 151628924,
-  "sha256": "a054fb9c38e9a5c0f487f0c2fc79127bde4353ff05f1be21e9180d803c3e458a",
-  "notes": "모바일 POS 1.0.82+85\n- 보관 목록의 휴일과 작업 요일을 POS와 같은 기준으로 표시합니다.\n- 고객 응대 주의 표시를 고객 정보와 드롭오프 화면에 반영합니다.\n- 모바일 보관의 Firebase 연결 방식은 유지합니다.\n",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.82%2B85/YorbaMobile-1.0.82-85.apk"
+  "sha256": "c302fb8eb174bf70f43a5d66ce6382ba5587fafb09a3e6d10d48c362632e7f6a",
+  "notes": "모바일 POS 1.0.83+86\n- 결제와 픽업이 누락된 주문도 영수증을 촬영하고 결제 기록을 추가할 수 있습니다.\n- 결제 확인 시 선택한 날짜와 시간으로 픽업을 별도 확인합니다.\n- 이미 결제된 주문은 결제 기록을 유지하고 누락된 픽업만 확인합니다.\n",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.83%2B86/YorbaMobile-1.0.83-86.apk"
 }
