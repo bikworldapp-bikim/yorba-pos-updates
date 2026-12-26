@@ -3,13 +3,15 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+185</title>
-      <description># Windows POS 1.0.42+185
+      <title>Windows POS 1.0.42+187</title>
+      <description># Windows POS 1.0.42+187
 
-- 고객 관리 검색 결과의 마지막 방문일 옆에 오늘까지 지난 날짜 수를 표시합니다.
-- 마지막 방문 기록이 없거나 미래 날짜인 경우에는 대시로 표시합니다.
+- 고객 정보 화면의 좁은 창에서 선택란이 화면 밖으로 넘치던 문제를 수정했습니다.
+- 고객용 태블릿의 날짜 선택과 공휴일 표시, 고객 요청 알림을 개선했습니다.
+- 고객 목록의 응대 주의 표시, 검색 조건, 광고 문자 동의 및 메시지 발송 화면 변경을 포함합니다.
+- 가격표 인쇄 미리보기의 날짜별 화면 검증을 안정화했습니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B185/YorbaPOS-1.0.42.185-Setup.exe" sparkle:version="1.0.42.185" sparkle:os="windows" sparkle:dsaSignature="MD0CHQC8IilnPE/OTj/w1CaXOU5f/HyU7IEGlw6UXwilAhw3raeohPi/l33u+Wimb18CpBGVpXWM1Ah2oNlZ" length="119474065" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B187/YorbaPOS-1.0.42.187-Setup.exe" sparkle:version="1.0.42.187" sparkle:os="windows" sparkle:dsaSignature="MDwCHEooK3CmpSMhoMQyF/5DM1nxdDBKFx0O8q2UScICHAw1Lf5+yGB/9VokAVHTTB7pCJs68qsgxgOJLXQ=" length="119299323" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
