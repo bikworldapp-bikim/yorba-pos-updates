@@ -3,13 +3,12 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+197</title>
-      <description># Windows POS 1.0.42+197
+      <title>Windows POS 1.0.42+198</title>
+      <description># Windows POS 1.0.42+198
 
-- 픽업 화면에서 Gift가 해제된 고객 이름 옆에는 깜빡이지 않는 회색 선물상자가 표시됩니다. 누르면 Gift가 체크됩니다.
-- 빨간 선물상자는 1초 주기로 깜빡입니다. 선물을 지급한 뒤 선물상자를 누르고 Yes를 선택하면 체크가 해제됩니다.
+- 실제 고객 할인금액이 $0이면 스토어용 인보이스와 고객용 상세 인보이스에 할인율을 표시하지 않습니다. 추가 할인금액은 기존대로 표시합니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B197/YorbaPOS-1.0.42.197-Setup.exe" sparkle:version="1.0.42.197" sparkle:os="windows" sparkle:dsaSignature="MD0CHQCAzPRf77fi8SF+2KDT/hyprKBgvTC1WUji+pUDAhwpNhTIJXwxqQceIP2s01Vcp/bzPSEpq3lciiRj" length="119455113" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B198/YorbaPOS-1.0.42.198-Setup.exe" sparkle:version="1.0.42.198" sparkle:os="windows" sparkle:dsaSignature="MDwCHDFw3MOGG3ycIfXurxO6JrGzcJabqcwOoi41jw0CHArDVzCR5m46LEH66LQw34pc4b2uaVjubAbQBtg=" length="119458650" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
