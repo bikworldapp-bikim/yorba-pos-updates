@@ -3,12 +3,13 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+195</title>
-      <description># Windows POS 1.0.42+195
+      <title>Windows POS 1.0.42+196</title>
+      <description># Windows POS 1.0.42+196
 
-- 고객 편집 화면에서 Frequent, SMS, Gift 항목을 체크박스로 변경했습니다. 항목 이름이나 체크박스를 눌러 변경한 뒤 기존 저장 버튼으로 저장하세요.
+- 홈, 드롭오프, 픽업에서 고객 이름 옆의 선물상자를 눌러 선물 지급 여부를 확인합니다.
+- Yes를 누르면 해당 고객의 Gift 체크가 해제됩니다. No를 누르거나 창을 닫으면 그대로 유지됩니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B195/YorbaPOS-1.0.42.195-Setup.exe" sparkle:version="1.0.42.195" sparkle:os="windows" sparkle:dsaSignature="MD0CHQDA1hRV4Sp5QWfRABWMPdye9Ir/sVnUvl+6CsJAAhwQ9lC5WXHSCkaEbpn6Gvz7d/gMyO0j27QlqUE8" length="119526979" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B196/YorbaPOS-1.0.42.196-Setup.exe" sparkle:version="1.0.42.196" sparkle:os="windows" sparkle:dsaSignature="MD4CHQDN3k5ztUz7l/t2VOfaFIt44C86r/lvUTwG4nC+Ah0AwNtABgw88Tbqk4Ejm9iztB+34Mmrav+WSxD0DQ==" length="119512051" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
