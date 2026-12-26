@@ -1,9 +1,9 @@
 {
   "appId": "com.example.yorba_cleaners_pos",
-  "versionName": "1.0.81",
-  "versionCode": 84,
-  "size": 151547000,
-  "sha256": "30f248435dc5891d1079155415d6de790f88124a3c5e6c67d7dfda84c132364d",
-  "notes": "모바일 POS 1.0.81+84\n- 휴대폰에만 남은 중복 배치를 제거할 때 오래된 연결 기록 때문에 막히던 문제를 수정했습니다.\n- 제거에 실패하면 이유를 확인 창으로 표시합니다. 정상 배치와 연결된 영수증은 유지됩니다.\n- 영수증 배치 목록과 촬영 직후 화면에서 같은 배치의 사진을 열고 삭제한 뒤 다시 촬영할 수 있습니다.\n- 업로드된 잘못된 배치 사진은 해당 배치 기록에서도 숨기고 새 사진을 추가할 수 있습니다.\n- 같은 매장과 날짜에 새 배치를 중복 생성하지 않도록 확인합니다.\n- 연결된 영수증이 없는 중복 배치만 목록에서 제거하며, 자료는 복구를 위해 보존합니다.\n",
-  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.81%2B84/YorbaMobile-1.0.81-84.apk"
+  "versionName": "1.0.82",
+  "versionCode": 85,
+  "size": 151628924,
+  "sha256": "a054fb9c38e9a5c0f487f0c2fc79127bde4353ff05f1be21e9180d803c3e458a",
+  "notes": "모바일 POS 1.0.82+85\n- 보관 목록의 휴일과 작업 요일을 POS와 같은 기준으로 표시합니다.\n- 고객 응대 주의 표시를 고객 정보와 드롭오프 화면에 반영합니다.\n- 모바일 보관의 Firebase 연결 방식은 유지합니다.\n",
+  "apkUrl": "https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/mobile-android-v1.0.82%2B85/YorbaMobile-1.0.82-85.apk"
 }
