@@ -3,14 +3,14 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+189</title>
-      <description># Windows POS 1.0.42+189
+      <title>Windows POS 1.0.42+190</title>
+      <description># Windows POS 1.0.42+190
 
-- 응대 주의 고객의 이름을 홈 검색 결과와 드롭오프 화면에서 빨간색으로 표시하고 주의 아이콘을 추가했습니다.
-- 고객 편집 화면의 세 영역을 상단에 정렬하고 내용을 카드로 구분했습니다.
-- 고객관리 다중 검색에 실제 Store Credit 결제 이력 여부와 고객별 누적 사용액 범위를 추가했습니다.
+- 픽업 화면과 드롭오프·픽업에서 여는 결제 창에 수동 금전함 열기 버튼을 추가했습니다.
+- 프린터와 금전함 포트 선택, PC별 사용 설정은 도구의 관리자 설정으로 옮겼습니다.
+- 금전함은 기본적으로 꺼져 있으며, 버튼을 눌렀을 때만 선택한 프린터로 열기 신호를 보냅니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B189/YorbaPOS-1.0.42.189-Setup.exe" sparkle:version="1.0.42.189" sparkle:os="windows" sparkle:dsaSignature="MDwCGwTW+dqvVDk1PIOj5CgUoIwEs0l/yoZCMya5oQIdAL7zXhPqgOGv7JUu1pZgEpKnx8BU1Ath9zZ27oo=" length="119214133" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B190/YorbaPOS-1.0.42.190-Setup.exe" sparkle:version="1.0.42.190" sparkle:os="windows" sparkle:dsaSignature="MD0CHQCnmrCwa+yjjRkwTutG7bDiLU5Dc2ME74L7h6v6AhxJ8NiwhYOFH5VxEENMO89jBPGMeNqdOxVV+1If" length="119346182" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
