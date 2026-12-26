@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+195",
+  "tag_name": "v1.0.42+196",
   "draft": false,
   "prerelease": false,
-  "body": "# Windows POS 1.0.42+195\n\n- 고객 편집 화면에서 Frequent, SMS, Gift 항목을 체크박스로 변경했습니다. 항목 이름이나 체크박스를 눌러 변경한 뒤 기존 저장 버튼으로 저장하세요.\n"
+  "body": "# Windows POS 1.0.42+196\n\n- 홈, 드롭오프, 픽업에서 고객 이름 옆의 선물상자를 눌러 선물 지급 여부를 확인합니다.\n- Yes를 누르면 해당 고객의 Gift 체크가 해제됩니다. No를 누르거나 창을 닫으면 그대로 유지됩니다.\n"
 }
