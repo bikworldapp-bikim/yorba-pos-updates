@@ -3,12 +3,14 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+198</title>
-      <description># Windows POS 1.0.42+198
+      <title>Windows POS 1.0.42+199</title>
+      <description># Windows POS 1.0.42+199
 
-- 실제 고객 할인금액이 $0이면 스토어용 인보이스와 고객용 상세 인보이스에 할인율을 표시하지 않습니다. 추가 할인금액은 기존대로 표시합니다.
+- 고객 관리에서 조건부 할인 고객과 할인 기간이 지난 미픽업 주문을 검색하고 선택 고객의 할인 조건을 초기화할 수 있습니다.
+- 새 주문부터 할인 기간을 저장하고 스토어용 및 고객용 상세 인보이스에 픽업 기한을 표시합니다.
+- 픽업 화면에서 미결제 주문의 Discount expired 버튼을 누르면 할인 취소 전후 금액을 확인하고 할인을 유지하거나 취소할 수 있습니다. 고객 태블릿에서는 금액 비교만 가능합니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B198/YorbaPOS-1.0.42.198-Setup.exe" sparkle:version="1.0.42.198" sparkle:os="windows" sparkle:dsaSignature="MDwCHDFw3MOGG3ycIfXurxO6JrGzcJabqcwOoi41jw0CHArDVzCR5m46LEH66LQw34pc4b2uaVjubAbQBtg=" length="119458650" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B199/YorbaPOS-1.0.42.199-Setup.exe" sparkle:version="1.0.42.199" sparkle:os="windows" sparkle:dsaSignature="MDwCHC0GpJoxLg1vNPL4M8C6xTirP3cyf5rLqQUG65UCHBtuREwxSOm9fw3Wd9Lchr7MfvFOYV4L50RwaEk=" length="119557182" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
