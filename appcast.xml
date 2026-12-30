@@ -3,13 +3,13 @@
   <channel>
     <title>Yorba Cleaners POS</title>
     <item>
-      <title>Windows POS 1.0.42+200</title>
-      <description># Windows POS 1.0.42+200
+      <title>Windows POS 1.0.42+201</title>
+      <description># Windows POS 1.0.42+201
 
-- 태블릿 고객 화면의 Processing 주문에 Expected 예정일을 표시합니다.
-- 태블릿 화면 캐시를 갱신합니다.
+- 태블릿의 로컬 POS 연결 정상 표시는 초록색으로 표시합니다.
+- 연결이 끊기면 빨간색으로 깜박이고 재연결되면 초록색으로 복귀합니다.
 </description>
-      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B200/YorbaPOS-1.0.42.200-Setup.exe" sparkle:version="1.0.42.200" sparkle:os="windows" sparkle:dsaSignature="MD0CHEuLpP9KGbxfD6OaHtrUaDqbeD0mNaCvae5uxcICHQCzd/C1kXDrpctB2gQYK0FuKBwc4kB6lwEUaYWX" length="119347208" type="application/octet-stream" />
+      <enclosure url="https://github.com/bikworldapp-bikim/yorba-pos-updates/releases/download/v1.0.42%2B201/YorbaPOS-1.0.42.201-Setup.exe" sparkle:version="1.0.42.201" sparkle:os="windows" sparkle:dsaSignature="MDwCHDK4xM/b0bZYvAUydMX9acDj3D1+iOO6Mn6GLrUCHF/uTpMT0pnGd7y4+acufbeGl3hBzGm7LQjGBBc=" length="119587217" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
