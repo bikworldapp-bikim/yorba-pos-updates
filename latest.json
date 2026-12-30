@@ -1,6 +1,6 @@
 {
-  "tag_name": "v1.0.42+200",
+  "tag_name": "v1.0.42+201",
   "draft": false,
   "prerelease": false,
-  "body": "# Windows POS 1.0.42+200\n\n- 태블릿 고객 화면의 Processing 주문에 Expected 예정일을 표시합니다.\n- 태블릿 화면 캐시를 갱신합니다.\n"
+  "body": "# Windows POS 1.0.42+201\n\n- 태블릿의 로컬 POS 연결 정상 표시는 초록색으로 표시합니다.\n- 연결이 끊기면 빨간색으로 깜박이고 재연결되면 초록색으로 복귀합니다.\n"
 }
